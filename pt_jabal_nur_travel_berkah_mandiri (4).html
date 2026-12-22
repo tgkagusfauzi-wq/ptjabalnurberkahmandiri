@@ -1,0 +1,2277 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT. JABAL NUR TRAVEL BERKAH MANDIRI | Umrah, Haji & Wisata Halal</title>
+  <link id="faviconLink" rel="icon" type="image/jpeg" href="https://drive.google.com/uc?export=view&id=106BJT3TKiqJ0tfyhUBTRJNq1n-6l-rzS">
+  <link id="shortcutIconLink" rel="shortcut icon" type="image/jpeg" href="https://drive.google.com/thumbnail?id=106BJT3TKiqJ0tfyhUBTRJNq1n-6l-rzS&sz=w256">
+  <link id="appleTouchIconLink" rel="apple-touch-icon" href="https://drive.google.com/thumbnail?id=106BJT3TKiqJ0tfyhUBTRJNq1n-6l-rzS&sz=w256">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emerald: {
+              deep: '#0B3B2D',
+              dark: '#07281E',
+              mid: '#11513E',
+              soft: '#EBF3F0'
+            },
+            gold: {
+              DEFAULT: '#C8A24A',
+              light: '#DFC37A',
+              dark: '#A4802E',
+              soft: '#FBF7EC'
+            },
+            ivory: '#FAF8F3',
+            charcoal: '#232926'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Pola Geometris Islami Halus untuk Latar Hero & Aksen */
+    .islamic-pattern {
+      background-color: #0B3B2D;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(200, 162, 74, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(200, 162, 74, 0.10) 0%, transparent 45%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C8A24A' fill-opacity='0.07'%3E%3Cpath d='M30 0l8.5 14.5L55 15l-8.5 15L55 45l-16.5.5L30 60l-8.5-14.5L5 45l8.5-15L5 15l16.5-.5L30 0zm0 11l-5 8.5L15 20l5 10-5 10 10 .5 5 8.5 5-8.5 10-.5-5-10 5-10-10-.5L30 11z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #DFC37A 0%, #C8A24A 50%, #E7D08E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #D5B35F 0%, #B89138 100%);
+      transition: all 0.3s ease;
+    }
+    .gold-btn:hover {
+      background: linear-gradient(135deg, #E2C578 0%, #C8A24A 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(200, 162, 74, 0.4);
+    }
+
+    .card-hover {
+      transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 35px -10px rgba(11, 59, 45, 0.14);
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: scale(0.96) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-modal {
+      animation: modalIn 0.25s ease-out forwards;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #FAF8F3; }
+    ::-webkit-scrollbar-thumb { background: #C8A24A; border-radius: 99px; }
+  </style>
+</head>
+<body class="bg-ivory text-charcoal font-sans antialiased selection:bg-gold/30 selection:text-emerald-deep">
+
+  <!-- TOP BAR KONTAK RESMI -->
+  <div class="bg-emerald-dark text-ivory/90 text-xs py-2 border-b border-gold/20 hidden sm:block">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-5">
+        <a id="topbarEmailLink" href="mailto:ptjabalnurberkahmandiri@gmail.com" class="hover:text-gold-light transition flex items-center gap-2">
+          <i class="fa-regular fa-envelope text-gold"></i>
+          <span id="topbarEmailText">ptjabalnurberkahmandiri@gmail.com</span>
+        </a>
+        <a id="topbarWaLink" href="https://wa.me/6285169065170" target="_blank" rel="noopener" class="hover:text-gold-light transition flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-gold"></i>
+          <span id="topbarWaText">WA Admin: 085169065170</span>
+        </a>
+      </div>
+      <div class="flex items-center gap-2 text-gold-light/90">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span id="topbarHoursText">Melayani Ibadah Umrah, Haji &amp; Wisata Halal Terpercaya</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR STICKY -->
+  <header id="navbar" class="sticky top-0 z-40 bg-emerald-deep/95 backdrop-blur-md border-b border-gold/20 shadow-lg transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo & Nama Perusahaan -->
+        <a href="#beranda" class="flex items-center gap-3 group shrink-0">
+          <div class="w-11 h-11 rounded-full border-2 border-gold bg-emerald-dark flex items-center justify-center shadow-inner group-hover:scale-105 transition overflow-hidden relative">
+            <img id="brandLogoImg" src="https://drive.google.com/thumbnail?id=106BJT3TKiqJ0tfyhUBTRJNq1n-6l-rzS&sz=w256" alt="Logo PT. Jabal Nur Travel Berkah Mandiri" onerror="handleLogoFallback(this)" class="w-full h-full object-cover">
+            <svg id="brandLogoSvg" class="hidden w-6 h-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3L4 20h16L12 3z" />
+              <path d="M9.5 14.5l2.5-3 2.5 3" />
+              <circle cx="12" cy="7.5" r="1.2" fill="currentColor" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span id="brandShortName" class="block font-serif text-base sm:text-lg font-bold tracking-wide text-white">PT. JABAL NUR</span>
+            <span id="brandSubName" class="block text-[10px] sm:text-[11px] font-medium tracking-[0.18em] text-gold-light uppercase">Travel Berkah Mandiri</span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ivory/90">
+          <a href="#beranda" class="hover:text-gold-light transition">Beranda</a>
+          <a href="#paket" class="hover:text-gold-light transition">Paket Umrah &amp; Tour</a>
+          <a href="#artikel" class="hover:text-gold-light transition">Artikel &amp; Berita</a>
+          <a href="#tentang" class="hover:text-gold-light transition">Tentang Kami</a>
+          <a href="#kontak" class="hover:text-gold-light transition">Kontak</a>
+        </nav>
+
+        <!-- Tombol Aksi Desktop -->
+        <div class="hidden lg:flex items-center gap-2.5">
+          <button id="adminToggleBtn" onclick="handleAdminButtonClick()" class="hidden px-3.5 py-2 rounded-full text-xs font-semibold border border-gold/50 text-gold-light hover:bg-gold/15 transition flex items-center gap-2">
+            <i class="fa-solid fa-user-shield"></i>
+            <span id="adminToggleText">Login Admin</span>
+          </button>
+          <button id="logoutBtnDesktop" onclick="logoutAdmin()" class="hidden px-3 py-2 rounded-full text-xs font-semibold border border-red-300/50 text-red-200 hover:bg-red-500/20 transition" title="Keluar Admin">
+            <i class="fa-solid fa-right-from-bracket"></i>
+          </button>
+          <a id="navWaBtn" href="https://wa.me/6285169065170?text=Assalamu'alaikum%20Admin%20PT.%20Jabal%20Nur%20Travel%20Berkah%20Mandiri,%20saya%20ingin%20konsultasi%20paket%20Umrah%20%26%20Tour." target="_blank" rel="noopener" class="gold-btn text-emerald-dark font-bold text-xs px-5 py-2.5 rounded-full flex items-center gap-2 shadow-md">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            Konsultasi WA
+          </a>
+        </div>
+
+        <!-- Tombol Menu Mobile -->
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-gold-light hover:bg-white/10 transition" aria-label="Buka Menu">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-emerald-dark border-t border-gold/20 px-4 pt-3 pb-5 space-y-3 shadow-xl">
+      <a href="#beranda" onclick="toggleMobileMenu()" class="block py-2 text-ivory hover:text-gold-light border-b border-white/10">Beranda</a>
+      <a href="#paket" onclick="toggleMobileMenu()" class="block py-2 text-ivory hover:text-gold-light border-b border-white/10">Paket Umrah &amp; Tour</a>
+      <a href="#artikel" onclick="toggleMobileMenu()" class="block py-2 text-ivory hover:text-gold-light border-b border-white/10">Artikel &amp; Berita</a>
+      <a href="#tentang" onclick="toggleMobileMenu()" class="block py-2 text-ivory hover:text-gold-light border-b border-white/10">Tentang Kami</a>
+      <a href="#kontak" onclick="toggleMobileMenu()" class="block py-2 text-ivory hover:text-gold-light border-b border-white/10">Kontak</a>
+      <div class="pt-2 flex flex-col gap-2.5">
+        <button id="adminToggleBtnMobile" onclick="handleAdminButtonClick(); toggleMobileMenu();" class="hidden w-full py-2.5 rounded-full text-xs font-semibold border border-gold text-gold-light flex items-center justify-center gap-2">
+          <i class="fa-solid fa-user-shield"></i>
+          <span id="adminToggleTextMobile">Login Admin</span>
+        </button>
+        <button id="logoutBtnMobile" onclick="logoutAdmin(); toggleMobileMenu();" class="hidden w-full py-2.5 rounded-full text-xs font-semibold border border-red-300/60 text-red-200 flex items-center justify-center gap-2">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          Keluar Admin
+        </button>
+        <a id="mobileWaBtn" href="https://wa.me/6285169065170?text=Assalamu'alaikum%20Admin%20PT.%20Jabal%20Nur%20Travel%20Berkah%20Mandiri,%20saya%20ingin%20konsultasi%20paket%20Umrah%20%26%20Tour." target="_blank" rel="noopener" class="gold-btn text-emerald-dark font-bold text-xs py-3 rounded-full flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          Hubungi WA: 085169065170
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION MEWAH -->
+  <section id="beranda" class="islamic-pattern relative overflow-hidden text-white pt-16 pb-24 lg:pt-24 lg:pb-32">
+    <img id="heroBannerBg" src="" alt="Banner Hero" onerror="this.classList.add('hidden')" class="hidden absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-emerald-mid/40 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Teks Utama -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-gold/40 text-gold-light text-xs font-medium mb-6 backdrop-blur-sm">
+            <i class="fa-solid fa-star-and-crescent text-gold"></i>
+            <span id="heroBadgeText">PT. JABAL NUR TRAVEL BERKAH MANDIRI</span>
+          </div>
+
+          <h1 id="heroTitleText" class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            Wujudkan Perjalanan <span class="gold-gradient-text italic">Ibadah Suci</span> &amp; Wisata Halal Bersama Kami
+          </h1>
+
+          <p id="heroSubtitleText" class="text-ivory/85 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8 font-light">
+            Melayani keberangkatan Umrah, Haji, dan Wisata Halal domestik maupun internasional dengan bimbingan profesional, fasilitas terbaik, dan pelayanan penuh kehangatan dari hati ke hati.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#paket" class="gold-btn w-full sm:w-auto px-8 py-4 rounded-full text-emerald-dark font-bold text-sm tracking-wide flex items-center justify-center gap-2 shadow-xl">
+              <i class="fa-solid fa-kaaba"></i>
+              <span id="heroCtaText">Lihat Paket Unggulan</span>
+            </a>
+            <a id="heroWaBtn" href="https://wa.me/6285169065170?text=Assalamu'alaikum%20Admin%20PT.%20Jabal%20Nur%20Travel%20Berkah%20Mandiri,%20saya%20ingin%20tanya%20jadwal%20keberangkatan." target="_blank" rel="noopener" class="w-full sm:w-auto px-8 py-4 rounded-full border border-gold/70 text-gold-light hover:bg-gold hover:text-emerald-dark font-semibold text-sm transition flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              Hubungi Admin WA
+            </a>
+            <button onclick="openAdminTab('beranda')" data-admin-only class="hidden px-4 py-3.5 rounded-full bg-white/15 border border-gold/60 text-gold-light hover:bg-gold hover:text-emerald-dark text-xs font-bold transition">
+              <i class="fa-regular fa-pen-to-square mr-1"></i>Edit Beranda
+            </button>
+          </div>
+
+          <!-- Statistik Singkat -->
+          <div class="grid grid-cols-3 gap-4 sm:gap-8 mt-12 pt-8 border-t border-gold/25 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p id="stat1Value" class="font-serif text-2xl sm:text-3xl font-bold text-gold-light">100%</p>
+              <p id="stat1Label" class="text-xs text-ivory/75 mt-1">Amanah &amp; Resmi</p>
+            </div>
+            <div>
+              <p id="stat2Value" class="font-serif text-2xl sm:text-3xl font-bold text-gold-light">24/7</p>
+              <p id="stat2Label" class="text-xs text-ivory/75 mt-1">Pendampingan</p>
+            </div>
+            <div>
+              <p id="stat3Value" class="font-serif text-2xl sm:text-3xl font-bold text-gold-light">5★</p>
+              <p id="stat3Label" class="text-xs text-ivory/75 mt-1">Layanan Nyaman</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ilustrasi Kubah & Siluet Masjidil Haram (SVG) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+            <div class="absolute inset-0 rounded-[2.5rem] border border-gold/40 translate-x-3 translate-y-3 pointer-events-none"></div>
+            <div class="relative rounded-[2.5rem] overflow-hidden bg-gradient-to-b from-emerald-mid/70 via-emerald-dark to-emerald-dark border border-gold/50 p-8 sm:p-10 shadow-2xl text-center">
+              <svg viewBox="0 0 320 260" class="w-full h-auto mx-auto mb-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="goldGrad" x1="0" y1="0" x2="320" y2="260" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#E8D28F"/>
+                    <stop offset="50%" stop-color="#C8A24A"/>
+                    <stop offset="100%" stop-color="#9E7926"/>
+                  </linearGradient>
+                </defs>
+                <path d="M238 42a22 22 0 1 1-16 37 18 18 0 1 0 16-37z" fill="url(#goldGrad)" opacity="0.9"/>
+                <circle cx="255" cy="52" r="3" fill="#DFC37A"/>
+                <circle cx="160" cy="145" r="95" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="4 6" opacity="0.45"/>
+                <rect x="64" y="108" width="16" height="122" rx="2" stroke="url(#goldGrad)" stroke-width="2" fill="#0B3B2D"/>
+                <path d="M62 108l10-22 10 22H62z" fill="url(#goldGrad)"/>
+                <rect x="240" y="108" width="16" height="122" rx="2" stroke="url(#goldGrad)" stroke-width="2" fill="#0B3B2D"/>
+                <path d="M238 108l10-22 10 22h-20z" fill="url(#goldGrad)"/>
+                <path d="M98 185c0-42 28-72 62-72s62 30 62 72H98z" fill="#11513E" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                <path d="M160 113V96" stroke="url(#goldGrad)" stroke-width="2.5"/>
+                <circle cx="160" cy="92" r="4" fill="url(#goldGrad)"/>
+                <rect x="80" y="185" width="160" height="45" fill="#07281E" stroke="url(#goldGrad)" stroke-width="2"/>
+                <path d="M140 230v-22a20 20 0 0 1 40 0v22" fill="url(#goldGrad)" opacity="0.85"/>
+                <line x1="25" y1="230" x2="295" y2="230" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <p class="font-serif italic text-gold-light text-lg mb-1">“Labbaykallāhumma Labbayk”</p>
+              <p class="text-xs text-ivory/75 tracking-wider uppercase">Melangkah Menuju Baitullah dengan Tenang</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POSTINGAN / SOROTAN BERANDA -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mt-14">
+      <div class="bg-emerald-dark/80 backdrop-blur-md border border-gold/35 rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-[11px] font-bold tracking-[0.2em] text-gold-light uppercase">Sorotan &amp; Pengumuman</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Postingan Beranda Terbaru</h2>
+          </div>
+          <button onclick="openHomePostModal()" data-admin-only class="hidden gold-btn px-5 py-2.5 rounded-full text-emerald-dark font-bold text-xs flex items-center justify-center gap-2 shrink-0">
+            <i class="fa-solid fa-plus"></i>
+            Tambah Postingan Beranda
+          </button>
+        </div>
+        <div id="homePostsGrid" class="grid md:grid-cols-3 gap-5"></div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-0 left-0 right-0 leading-none">
+      <svg viewBox="0 0 1440 54" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-8 sm:h-12">
+        <path d="M0 54h1440V22C1180 54 960 0 720 0S260 54 0 22v32z" fill="#FAF8F3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN KAMI -->
+  <section id="tentang" class="py-20 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold tracking-[0.22em] text-gold-dark uppercase">Mengapa Memilih Kami</span>
+        <h2 id="aboutTitleText" class="font-serif text-3xl sm:text-4xl font-bold text-emerald-deep mt-2 mb-4">Komitmen Pelayanan Terbaik</h2>
+        <div class="w-20 h-1 bg-gold mx-auto rounded-full mb-4"></div>
+        <p id="aboutDescText" class="text-charcoal/75 text-sm sm:text-base leading-relaxed">
+          PT. Jabal Nur Travel Berkah Mandiri hadir untuk memastikan setiap langkah ibadah dan perjalanan wisata halal Anda berlangsung khusyuk, aman, dan berkesan.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-3xl p-7 border border-gold/20 shadow-sm card-hover text-center">
+          <div class="w-16 h-16 rounded-2xl bg-emerald-soft text-emerald-deep flex items-center justify-center mx-auto mb-5 text-2xl border border-emerald-deep/10">
+            <i class="fa-solid fa-certificate text-gold-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-emerald-deep mb-2">Izin Resmi &amp; Terpercaya</h3>
+          <p class="text-sm text-charcoal/70 leading-relaxed">Dikelola secara profesional dengan transparansi jadwal, biaya, dan kepastian keberangkatan bagi seluruh jamaah.</p>
+        </div>
+        <div class="bg-white rounded-3xl p-7 border border-gold/20 shadow-sm card-hover text-center">
+          <div class="w-16 h-16 rounded-2xl bg-emerald-soft text-emerald-deep flex items-center justify-center mx-auto mb-5 text-2xl border border-emerald-deep/10">
+            <i class="fa-solid fa-user-tie text-gold-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-emerald-deep mb-2">Pembimbing Berpengalaman</h3>
+          <p class="text-sm text-charcoal/70 leading-relaxed">Didampingi Muthawif dan Tour Leader bersertifikat yang membimbing ibadah sesuai sunnah dengan sabar &amp; ramah.</p>
+        </div>
+        <div class="bg-white rounded-3xl p-7 border border-gold/20 shadow-sm card-hover text-center">
+          <div class="w-16 h-16 rounded-2xl bg-emerald-soft text-emerald-deep flex items-center justify-center mx-auto mb-5 text-2xl border border-emerald-deep/10">
+            <i class="fa-solid fa-hotel text-gold-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-emerald-deep mb-2">Hotel &amp; Pesawat Terbaik</h3>
+          <p class="text-sm text-charcoal/70 leading-relaxed">Akomodasi nyaman dekat Masjidil Haram &amp; Nabawi serta maskapai ternama untuk kenyamanan perjalanan Anda.</p>
+        </div>
+        <div class="bg-white rounded-3xl p-7 border border-gold/20 shadow-sm card-hover text-center">
+          <div class="w-16 h-16 rounded-2xl bg-emerald-soft text-emerald-deep flex items-center justify-center mx-auto mb-5 text-2xl border border-emerald-deep/10">
+            <i class="fa-solid fa-headset text-gold-dark"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-emerald-deep mb-2">Layanan 24/7 Ramah</h3>
+          <p class="text-sm text-charcoal/70 leading-relaxed">Tim admin dan tim lapangan kami siap membantu kebutuhan Anda kapan saja mulai dari pendaftaran hingga kepulangan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET UMRAH & TOUR UNGGULAN -->
+  <section id="paket" class="py-20 bg-emerald-soft/60 border-y border-gold/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div class="text-center md:text-left max-w-2xl">
+          <span class="text-xs font-bold tracking-[0.22em] text-gold-dark uppercase">Pilihan Perjalanan</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-deep mt-2 mb-3">Paket Umrah &amp; Tour Unggulan</h2>
+          <p class="text-charcoal/75 text-sm sm:text-base">
+            Pilih paket terbaik sesuai rencana ibadah dan liburan halal keluarga Anda. Harga dapat disesuaikan dengan jadwal keberangkatan.
+          </p>
+        </div>
+        <button onclick="openPackageModal()" data-admin-only class="hidden gold-btn shrink-0 px-6 py-3 rounded-full text-emerald-dark font-bold text-sm flex items-center justify-center gap-2 shadow-md">
+          <i class="fa-solid fa-plus"></i>
+          Tambah Paket Baru
+        </button>
+      </div>
+      <div id="packagesGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ARTIKEL, BERITA & PANEL ADMIN -->
+  <section id="artikel" class="py-20 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold tracking-[0.22em] text-gold-dark uppercase">Informasi &amp; Edukasi</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-deep mt-2">Artikel, Berita &amp; Info Travel</h2>
+          <p class="text-sm text-charcoal/70 mt-2 max-w-xl">
+            Baca panduan ibadah, info promo, dan tulis komentar di setiap artikel. Pembuatan, pengeditan, dan penghapusan postingan khusus admin terverifikasi.
+          </p>
+        </div>
+        <button onclick="openPostModal()" data-admin-only class="hidden gold-btn shrink-0 px-6 py-3 rounded-full text-emerald-dark font-bold text-sm flex items-center justify-center gap-2 shadow-md">
+          <i class="fa-solid fa-plus"></i>
+          Buat Postingan Baru
+        </button>
+      </div>
+
+      <!-- PANEL ADMIN MODE BERTAB -->
+      <div id="adminPanel" class="hidden mb-10 bg-white border-2 border-gold/50 rounded-3xl p-5 sm:p-7 shadow-xl">
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-4 mb-5 border-b border-gold/25">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-soft text-emerald-deep text-xs font-bold">
+              <i class="fa-solid fa-shield-check text-gold-dark"></i>
+              <span>Admin Terverifikasi: <strong id="activeAdminEmailText">-</strong></span>
+            </div>
+            <p class="text-xs text-charcoal/65 mt-1.5">Kelola Beranda, Paket, Artikel, Kontak, Logo, dan status 3 Akun Admin Resmi (tersimpan di localStorage).</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="exportBackupJson()" class="px-3.5 py-2 rounded-xl bg-emerald-soft hover:bg-emerald-deep hover:text-white text-emerald-deep text-xs font-bold transition">
+              <i class="fa-solid fa-download mr-1"></i>Export JSON
+            </button>
+            <label class="px-3.5 py-2 rounded-xl bg-emerald-soft hover:bg-emerald-deep hover:text-white text-emerald-deep text-xs font-bold transition cursor-pointer">
+              <i class="fa-solid fa-upload mr-1"></i>Import JSON
+              <input type="file" accept="application/json" onchange="importBackupJson(event)" class="hidden">
+            </label>
+            <button onclick="resetAllDefault()" class="px-3.5 py-2 rounded-xl bg-red-50 hover:bg-red-600 hover:text-white text-red-600 text-xs font-bold transition">
+              Reset Default
+            </button>
+            <button onclick="logoutAdmin()" class="px-3.5 py-2 rounded-xl bg-emerald-dark text-gold-light text-xs font-bold hover:opacity-90 transition">
+              Keluar
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-6" role="tablist">
+          <button data-admin-tab="beranda" onclick="switchAdminTab('beranda')" class="admin-tab-btn px-4 py-2 rounded-full text-xs font-bold bg-emerald-deep text-gold-light">Beranda</button>
+          <button data-admin-tab="paket" onclick="switchAdminTab('paket')" class="admin-tab-btn px-4 py-2 rounded-full text-xs font-bold bg-emerald-soft text-emerald-deep">Paket</button>
+          <button data-admin-tab="artikel" onclick="switchAdminTab('artikel')" class="admin-tab-btn px-4 py-2 rounded-full text-xs font-bold bg-emerald-soft text-emerald-deep">Artikel</button>
+          <button data-admin-tab="kontak" onclick="switchAdminTab('kontak')" class="admin-tab-btn px-4 py-2 rounded-full text-xs font-bold bg-emerald-soft text-emerald-deep">Kontak</button>
+          <button data-admin-tab="logo" onclick="switchAdminTab('logo')" class="admin-tab-btn px-4 py-2 rounded-full text-xs font-bold bg-emerald-soft text-emerald-deep">Logo</button>
+          <button data-admin-tab="admin" onclick="switchAdminTab('admin')" class="admin-tab-btn px-4 py-2 rounded-full text-xs font-bold bg-emerald-soft text-emerald-deep">Admin</button>
+        </div>
+
+        <!-- TAB 1: BERANDA -->
+        <form id="tabBeranda" onsubmit="saveHeroSettings(event)" class="admin-tab-pane grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Badge Hero</label>
+            <input id="heroBadgeInput" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Teks Tombol CTA Utama</label>
+            <input id="heroCtaInput" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Judul Hero</label>
+            <input id="heroTitleInput" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Subjudul Hero</label>
+            <textarea id="heroSubtitleInput" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Judul Tentang Kami</label>
+            <input id="aboutTitleInput" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">URL Gambar Latar / Banner (Opsional)</label>
+            <input id="heroBannerInput" type="text" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Deskripsi Tentang Kami</label>
+            <textarea id="aboutDescInput" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm"></textarea>
+          </div>
+          <div class="grid grid-cols-3 gap-3 md:col-span-2">
+            <div>
+              <label class="block text-xs font-bold text-emerald-deep mb-1">Stat 1 Nilai</label>
+              <input id="stat1ValueInput" type="text" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-xs">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-deep mb-1">Stat 2 Nilai</label>
+              <input id="stat2ValueInput" type="text" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-xs">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-deep mb-1">Stat 3 Nilai</label>
+              <input id="stat3ValueInput" type="text" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-xs">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-deep mb-1">Stat 1 Label</label>
+              <input id="stat1LabelInput" type="text" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-xs">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-deep mb-1">Stat 2 Label</label>
+              <input id="stat2LabelInput" type="text" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-xs">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-deep mb-1">Stat 3 Label</label>
+              <input id="stat3LabelInput" type="text" class="w-full px-3 py-2 rounded-xl border border-gray-200 text-xs">
+            </div>
+          </div>
+          <div class="md:col-span-2 flex justify-end">
+            <button type="submit" class="gold-btn px-6 py-2.5 rounded-full text-emerald-dark font-bold text-xs">Simpan Beranda</button>
+          </div>
+          <div class="md:col-span-2 pt-4 border-t border-gold/20">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <h4 class="font-serif font-bold text-emerald-deep text-sm">Kelola Postingan di Beranda</h4>
+              <button type="button" onclick="openHomePostModal()" class="gold-btn px-4 py-2 rounded-full text-emerald-dark font-bold text-xs">
+                <i class="fa-solid fa-plus mr-1"></i>Tambah Postingan Beranda
+              </button>
+            </div>
+            <div id="adminHomePostsList" class="divide-y divide-gray-100 border border-gray-100 rounded-2xl overflow-hidden bg-ivory/60"></div>
+          </div>
+        </form>
+
+        <!-- TAB 2: PAKET -->
+        <div id="tabPaket" class="admin-tab-pane hidden space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <p class="text-sm text-charcoal/75">Kelola seluruh paket Umrah &amp; Tour yang tampil di halaman utama.</p>
+            <button type="button" onclick="openPackageModal()" class="gold-btn px-5 py-2.5 rounded-full text-emerald-dark font-bold text-xs">
+              <i class="fa-solid fa-plus mr-1"></i>Tambah Paket Baru
+            </button>
+          </div>
+          <div id="adminPackagesList" class="divide-y divide-gray-100 border border-gray-100 rounded-2xl overflow-hidden bg-ivory/60"></div>
+        </div>
+
+        <!-- TAB 3: ARTIKEL -->
+        <div id="tabArtikel" class="admin-tab-pane hidden space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <p class="text-sm text-charcoal/75">Kelola artikel, berita, dan promo perjalanan.</p>
+            <button type="button" onclick="openPostModal()" class="gold-btn px-5 py-2.5 rounded-full text-emerald-dark font-bold text-xs">
+              <i class="fa-solid fa-plus mr-1"></i>Buat Postingan Baru
+            </button>
+          </div>
+          <div id="adminPostsList" class="divide-y divide-gray-100 border border-gray-100 rounded-2xl overflow-hidden bg-ivory/60"></div>
+        </div>
+
+        <!-- TAB 4: KONTAK -->
+        <form id="tabKontak" onsubmit="saveContactSettings(event)" class="admin-tab-pane hidden grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Nama Perusahaan</label>
+            <input id="contactCompanyInput" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Email Resmi</label>
+            <input id="contactEmailInput" type="email" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Nomor WhatsApp Admin</label>
+            <input id="contactWaInput" type="text" required placeholder="085169065170" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Jam Operasional / Tagline Topbar</label>
+            <input id="contactHoursInput" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Alamat Kantor</label>
+            <input id="contactAddressInput" type="text" placeholder="Jl. Contoh No. 123, Kota" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Teks Footer</label>
+            <textarea id="contactFooterInput" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm"></textarea>
+          </div>
+          <div class="md:col-span-2 flex justify-end">
+            <button type="submit" class="gold-btn px-6 py-2.5 rounded-full text-emerald-dark font-bold text-xs">Simpan Kontak</button>
+          </div>
+        </form>
+
+        <!-- TAB 5: LOGO -->
+        <form id="tabLogo" onsubmit="saveLogoSettings(event)" class="admin-tab-pane hidden grid md:grid-cols-12 gap-4 items-end">
+          <div class="md:col-span-5">
+            <label class="block text-xs font-bold text-emerald-deep mb-1.5">URL Logo / Link Google Drive</label>
+            <input id="logoUrlInput" type="text" placeholder="https://drive.google.com/uc?export=view&id=..." class="w-full px-3.5 py-2.5 rounded-xl border border-gold/35 bg-white text-xs outline-none focus:border-emerald-deep">
+          </div>
+          <div class="md:col-span-4">
+            <label class="block text-xs font-bold text-emerald-deep mb-1.5">Atau Unggah File Logo (logo.jpeg / PNG)</label>
+            <input id="logoFileInput" type="file" accept="image/*" onchange="handleLogoFileUpload(event)" class="w-full px-3 py-2 rounded-xl border border-gold/35 bg-white text-xs file:mr-3 file:py-1 file:px-3 file:rounded-full file:border-0 file:bg-emerald-deep file:text-gold-light file:font-semibold">
+          </div>
+          <div class="md:col-span-3 flex gap-2">
+            <button type="submit" class="gold-btn flex-1 py-2.5 px-4 rounded-xl text-emerald-dark font-bold text-xs">Simpan Logo</button>
+            <button type="button" onclick="resetLogoDefault()" title="Kembali ke Emblem SVG" class="px-3 py-2.5 rounded-xl bg-white border border-gold/40 text-emerald-deep hover:bg-emerald-deep hover:text-white text-xs font-bold transition">Reset</button>
+          </div>
+        </form>
+
+        <!-- TAB 6: ADMIN (TERKUNCI HANYA 3 AKUN RESMI) -->
+        <div id="tabAdmin" class="admin-tab-pane hidden space-y-5">
+          <div class="grid md:grid-cols-2 gap-5">
+            <div class="bg-ivory rounded-2xl p-5 border border-gold/25">
+              <div class="flex items-center gap-2 mb-1">
+                <i class="fa-solid fa-lock text-gold-dark text-sm"></i>
+                <h4 class="font-serif font-bold text-emerald-deep">3 Akun Google Admin Resmi (Terkunci)</h4>
+              </div>
+              <p class="text-[11px] text-charcoal/65 mb-4">Hanya 3 akun Google resmi di bawah ini yang dapat masuk ke panel admin. Penambahan maupun penghapusan akun dinonaktifkan secara permanen.</p>
+              <ul id="allowlistRender" class="space-y-2.5 text-xs"></ul>
+            </div>
+            <form onsubmit="saveGisClientId(event)" class="bg-ivory rounded-2xl p-5 border border-gold/25 space-y-3">
+              <h4 class="font-serif font-bold text-emerald-deep">Google Identity Services (GIS) Opsional</h4>
+              <p class="text-xs text-charcoal/65">Isi Google OAuth Client ID jika ingin mengaktifkan tombol GIS resmi saat deployment.</p>
+              <input id="gisClientIdInput" type="text" placeholder="xxxxx.apps.googleusercontent.com" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-xs bg-white">
+              <button type="submit" class="px-5 py-2 rounded-xl bg-emerald-deep text-gold-light font-bold text-xs">Simpan Client ID</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div id="postsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- KONTAK RESMI & FORM WA -->
+  <section id="kontak" class="py-20 islamic-pattern text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="bg-emerald-dark/80 backdrop-blur-md border border-gold/35 rounded-[2rem] p-8 sm:p-12 lg:p-14 shadow-2xl">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <span class="text-xs font-bold tracking-[0.22em] text-gold-light uppercase">Siap Membantu Anda</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-4">Konsultasikan Rencana Ibadah &amp; Perjalanan Anda</h2>
+            <p class="text-ivory/80 text-sm sm:text-base leading-relaxed mb-6">
+              Hubungi tim resmi <strong id="contactCompanyInline">PT. JABAL NUR TRAVEL BERKAH MANDIRI</strong> untuk mendapatkan brosur jadwal keberangkatan terbaru, rincian fasilitas, serta penawaran khusus rombongan keluarga.
+            </p>
+            <p id="contactAddressText" class="text-xs text-gold-light/90 mb-6 hidden"></p>
+
+            <div class="space-y-4">
+              <a id="contactWaCard" href="https://wa.me/6285169065170" target="_blank" rel="noopener" class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-gold/25 hover:bg-white/10 transition group">
+                <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center text-2xl shrink-0 group-hover:scale-105 transition">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-ivory/70">WhatsApp Admin Resmi</p>
+                  <p id="contactWaDisplay" class="font-bold text-lg text-white">085169065170</p>
+                </div>
+              </a>
+
+              <a id="contactEmailCard" href="mailto:ptjabalnurberkahmandiri@gmail.com" class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-gold/25 hover:bg-white/10 transition group">
+                <div class="w-12 h-12 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center text-xl shrink-0 group-hover:scale-105 transition">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs text-ivory/70">Email Resmi Perusahaan</p>
+                  <p id="contactEmailDisplay" class="font-semibold text-sm sm:text-base text-white break-all">ptjabalnurberkahmandiri@gmail.com</p>
+                </div>
+              </a>
+            </div>
+            <button onclick="openAdminTab('kontak')" data-admin-only class="hidden mt-5 px-4 py-2 rounded-full bg-white/15 border border-gold/60 text-gold-light text-xs font-bold">
+              <i class="fa-regular fa-pen-to-square mr-1"></i>Edit Kontak
+            </button>
+          </div>
+
+          <div class="bg-ivory text-charcoal rounded-3xl p-6 sm:p-8 shadow-xl">
+            <h3 class="font-serif text-2xl font-bold text-emerald-deep mb-2">Kirim Pesan Cepat</h3>
+            <p class="text-xs text-charcoal/65 mb-6">Isi formulir singkat ini, lalu Anda akan langsung terhubung ke WhatsApp Admin kami.</p>
+            <form onsubmit="sendQuickWA(event)" class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold text-emerald-deep mb-1.5">Nama Lengkap</label>
+                <input id="waName" type="text" required placeholder="Contoh: H. Ahmad Fauzi" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm bg-white">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-emerald-deep mb-1.5">Pilih Layanan</label>
+                <select id="waService" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm bg-white"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-emerald-deep mb-1.5">Pesan / Pertanyaan</label>
+                <textarea id="waMsg" rows="3" placeholder="Tulis pertanyaan Anda mengenai jadwal atau jumlah peserta..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm bg-white"></textarea>
+              </div>
+              <button type="submit" class="gold-btn w-full py-3.5 rounded-full text-emerald-dark font-bold text-sm flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+                Kirim ke WhatsApp Admin
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-emerald-dark text-ivory/80 pt-14 pb-8 border-t border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div onclick="handleSecretLogoTap()" class="w-10 h-10 rounded-full border border-gold bg-emerald-deep flex items-center justify-center overflow-hidden cursor-pointer select-none" title="PT. Jabal Nur Travel Berkah Mandiri">
+              <img id="footerLogoImg" src="https://drive.google.com/thumbnail?id=106BJT3TKiqJ0tfyhUBTRJNq1n-6l-rzS&sz=w256" alt="Logo Footer" onerror="handleLogoFallback(this)" class="w-full h-full object-cover">
+              <i class="hidden fa-solid fa-kaaba text-gold"></i>
+            </div>
+            <div>
+              <p class="font-serif font-bold text-white text-base">PT. JABAL NUR</p>
+              <p class="text-[10px] tracking-[0.2em] text-gold-light uppercase">Travel Berkah Mandiri</p>
+            </div>
+          </div>
+          <p id="footerDescText" class="text-sm text-ivory/70 leading-relaxed">
+            Mitra perjalanan ibadah Umrah, Haji, dan Wisata Halal yang mengutamakan kenyamanan, keamanan, serta keberkahan bagi setiap jamaah.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-serif text-white font-semibold text-lg mb-4">Tautan Cepat</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#beranda" class="hover:text-gold-light transition">Beranda</a></li>
+            <li><a href="#paket" class="hover:text-gold-light transition">Paket Umrah &amp; Tour</a></li>
+            <li><a href="#artikel" class="hover:text-gold-light transition">Artikel &amp; Berita</a></li>
+            <li><a href="#tentang" class="hover:text-gold-light transition">Keunggulan Kami</a></li>
+            <li><a href="#kontak" class="hover:text-gold-light transition">Kontak Resmi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-serif text-white font-semibold text-lg mb-4">Kontak Resmi</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-3">
+              <i class="fa-brands fa-whatsapp text-gold mt-1"></i>
+              <a id="footerWaLink" href="https://wa.me/6285169065170" target="_blank" rel="noopener" class="hover:text-gold-light transition">085169065170 (Admin WA)</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-regular fa-envelope text-gold mt-1"></i>
+              <a id="footerEmailLink" href="mailto:ptjabalnurberkahmandiri@gmail.com" class="hover:text-gold-light transition break-all">ptjabalnurberkahmandiri@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-ivory/60">
+        &copy; 2026 PT. JABAL NUR TRAVEL BERKAH MANDIRI. Seluruh Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a id="floatingWaBtn" href="https://wa.me/6285169065170?text=Assalamu'alaikum%20Admin%20PT.%20Jabal%20Nur%20Travel%20Berkah%20Mandiri,%20saya%20ingin%20bertanya%20mengenai%20paket%20travel." target="_blank" rel="noopener" aria-label="Chat WhatsApp Admin" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition ring-4 ring-white/80">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+  </a>
+
+  <!-- MODAL LOGIN ADMIN AKUN GOOGLE -->
+  <div id="googleLoginModal" class="hidden fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl animate-modal">
+      <div class="flex items-center justify-between mb-5">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-emerald-deep text-gold-light flex items-center justify-center">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-emerald-deep leading-tight">Login Admin Resmi</h3>
+            <p class="text-[11px] text-charcoal/60">Khusus 3 akun Google resmi yang terdaftar</p>
+          </div>
+        </div>
+        <button onclick="closeGoogleLoginModal()" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-charcoal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="loginErrorBox" class="hidden mb-4 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+      <form onsubmit="submitManualGoogleLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1.5">Email Akun Google Admin</label>
+          <input id="loginEmailInput" type="email" required placeholder="Masukkan email Google admin resmi" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm">
+        </div>
+        <button type="submit" class="gold-btn w-full py-3 rounded-full text-emerald-dark font-bold text-xs flex items-center justify-center gap-2">
+          <i class="fa-brands fa-google"></i>
+          Masuk sebagai Admin
+        </button>
+      </form>
+
+      <div class="mt-4 pt-4 border-t border-gray-100 text-[11px] text-charcoal/60 leading-relaxed">
+        <p class="font-semibold text-emerald-deep mb-1">Akses Terbatas (Terkunci 3 Akun):</p>
+        <p>Hanya 3 akun Google resmi yang dapat masuk. Selain 3 akun tersebut, akses akan otomatis ditolak.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL HOME POST -->
+  <div id="homePostModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl animate-modal max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h3 id="homePostModalTitle" class="font-serif text-xl font-bold text-emerald-deep">Tambah Postingan Beranda</h3>
+        <button onclick="closeHomePostModal()" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-charcoal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <form onsubmit="saveHomePost(event)" class="space-y-3.5">
+        <input type="hidden" id="editHomePostId">
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1">Judul Postingan Beranda *</label>
+          <input id="homePostTitle" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Tag / Label</label>
+            <input id="homePostTag" type="text" placeholder="Keberangkatan" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">URL Gambar (Opsional)</label>
+            <input id="homePostImage" type="text" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1">Isi Postingan *</label>
+          <textarea id="homePostContent" rows="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm"></textarea>
+        </div>
+        <div class="flex justify-end gap-2.5 pt-2">
+          <button type="button" onclick="closeHomePostModal()" class="px-5 py-2.5 rounded-full text-xs font-semibold text-charcoal/70 hover:bg-gray-100">Batal</button>
+          <button type="submit" class="gold-btn px-6 py-2.5 rounded-full text-emerald-dark font-bold text-xs">Simpan Postingan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL PACKAGE -->
+  <div id="packageModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl animate-modal max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-5">
+        <h3 id="packageModalTitle" class="font-serif text-2xl font-bold text-emerald-deep">Tambah Paket Baru</h3>
+        <button onclick="closePackageModal()" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-charcoal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <form onsubmit="savePackage(event)" class="space-y-4">
+        <input type="hidden" id="editPackageId">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Nama Paket *</label>
+            <input id="pkgName" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Kategori / Badge</label>
+            <input id="pkgBadge" type="text" placeholder="Favorit Jamaah" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Durasi / Jadwal *</label>
+            <input id="pkgDuration" type="text" required placeholder="Program 9 Hari" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Harga *</label>
+            <input id="pkgPrice" type="text" required placeholder="Rp 28.500.000" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">Catatan Harga</label>
+            <input id="pkgPriceNote" type="text" placeholder="*per jamaah" class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-emerald-deep mb-1">URL Gambar (Opsional)</label>
+            <input id="pkgImage" type="text" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm">
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1">Fasilitas / Highlight (1 baris = 1 poin)</label>
+          <textarea id="pkgFeatures" rows="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-sm"></textarea>
+        </div>
+        <label class="flex items-center gap-2 text-xs font-semibold text-emerald-deep">
+          <input id="pkgFeatured" type="checkbox" class="rounded border-gray-300">
+          Tandai sebagai Paket Unggulan (Border Emas)
+        </label>
+        <div class="flex justify-end gap-3 pt-2">
+          <button type="button" onclick="closePackageModal()" class="px-5 py-2.5 rounded-full text-sm font-semibold text-charcoal/70 hover:bg-gray-100">Batal</button>
+          <button type="submit" class="gold-btn px-7 py-2.5 rounded-full text-emerald-dark font-bold text-sm">Simpan Paket</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL POST -->
+  <div id="postModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl animate-modal max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-5">
+        <h3 id="postModalTitle" class="font-serif text-2xl font-bold text-emerald-deep">Buat Postingan Baru</h3>
+        <button onclick="closePostModal()" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center text-charcoal transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <form onsubmit="savePost(event)" class="space-y-4">
+        <input type="hidden" id="editPostId">
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1.5">Judul Artikel *</label>
+          <input id="postTitle" type="text" required placeholder="Contoh: Tips Memilih Perlengkapan Umrah" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1.5">Kategori</label>
+          <select id="postCategory" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm">
+            <option value="Tips Umrah">Tips Umrah</option>
+            <option value="Panduan Manasik">Panduan Manasik</option>
+            <option value="Promo & Jadwal">Promo &amp; Jadwal</option>
+            <option value="Wisata Halal">Wisata Halal</option>
+            <option value="Berita Travel">Berita Travel</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1.5">URL Gambar (Opsional)</label>
+          <input id="postImage" type="url" placeholder="https://contoh.com/gambar.jpg" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-emerald-deep mb-1.5">Isi Artikel *</label>
+          <textarea id="postContent" rows="5" required placeholder="Tulis isi artikel, berita, atau info promo di sini..." class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none text-sm"></textarea>
+        </div>
+        <div class="flex justify-end gap-3 pt-2">
+          <button type="button" onclick="closePostModal()" class="px-5 py-2.5 rounded-full text-sm font-semibold text-charcoal/70 hover:bg-gray-100 transition">Batal</button>
+          <button type="submit" class="gold-btn px-7 py-2.5 rounded-full text-emerald-dark font-bold text-sm">Simpan Postingan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL READ -->
+  <div id="readModal" class="hidden fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl animate-modal max-h-[92vh] overflow-y-auto">
+      <div id="readModalBody"></div>
+    </div>
+  </div>
+
+  <!-- MODAL CONFIRM DELETE -->
+  <div id="confirmDeleteModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl animate-modal">
+      <div class="w-14 h-14 rounded-full bg-red-50 text-red-600 flex items-center justify-center mx-auto mb-4 text-2xl">
+        <i class="fa-regular fa-trash-can"></i>
+      </div>
+      <h3 class="font-serif text-xl font-bold text-emerald-deep mb-2">Hapus Item?</h3>
+      <p class="text-sm text-charcoal/70 mb-6">Item ini beserta datanya akan dihapus dari daftar.</p>
+      <div class="flex gap-3 justify-center">
+        <button onclick="closeConfirmDelete()" class="px-5 py-2.5 rounded-full text-sm font-semibold bg-gray-100 hover:bg-gray-200 transition">Batal</button>
+        <button onclick="executeDeletePost()" class="px-5 py-2.5 rounded-full text-sm font-bold bg-red-600 hover:bg-red-700 text-white transition">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 bg-emerald-deep text-white px-5 py-3 rounded-full shadow-xl border border-gold/50 text-xs sm:text-sm font-medium flex items-center gap-2">
+    <i class="fa-solid fa-circle-check text-gold-light"></i>
+    <span id="toastMsg">Berhasil</span>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'jabal_nur_posts_v1';
+    const HOME_POSTS_KEY = 'jabal_nur_home_posts_v1';
+    const LOGO_STORAGE_KEY = 'jabal_nur_logo_v1';
+    const PACKAGES_KEY = 'jabal_nur_packages_v1';
+    const SITE_CONFIG_KEY = 'jabal_nur_site_config_v1';
+    const ADMIN_AUTH_KEY = 'jabal_nur_admin_session_v1';
+    const DRIVE_FILE_ID = '106BJT3TKiqJ0tfyhUBTRJNq1n-6l-rzS';
+    const DEFAULT_DRIVE_LOGO = `https://lh3.googleusercontent.com/d/${DRIVE_FILE_ID}`;
+
+    // =========================================================
+    // ALLOWLIST TERKUNCI: HANYA 3 AKUN GOOGLE RESMI
+    // =========================================================
+    const CORE_ADMIN_ALLOWLIST = [
+      'ptjabalnurberkahmandiri@gmail.com',
+      'lawfirmmusrizalsh@gmail.com',
+      'tgkagusfauzi@gmail.com'
+    ];
+
+    function normalizeEmail(email) {
+      return String(email || '').trim().toLowerCase();
+    }
+
+    function getAllowlist() {
+      return [...CORE_ADMIN_ALLOWLIST];
+    }
+
+    function isAuthorizedAdminEmail(email) {
+      return CORE_ADMIN_ALLOWLIST.includes(normalizeEmail(email));
+    }
+
+    const defaultHomePosts = [
+      {
+        id: 'home-1',
+        tag: 'Keberangkatan Terdekat',
+        title: 'Pendaftaran Umrah Awal Tahun 2027 Dibuka',
+        date: '22 Desember 2026',
+        image: '',
+        content: 'Kuota terbatas untuk keberangkatan Umrah Reguler Berkah 9 hari dan Umrah Plus Turki 12 hari. Konsultasikan jadwal dan dokumen Anda bersama Admin WA 085169065170.',
+        comments: []
+      },
+      {
+        id: 'home-2',
+        tag: 'Pendampingan Resmi',
+        title: 'Manasik & Bimbingan Muthawif Bersertifikat',
+        date: '18 Desember 2026',
+        image: '',
+        content: 'Setiap rombongan jamaah PT. Jabal Nur Travel Berkah Mandiri mendapatkan pembekalan manasik praktis serta pendampingan penuh sejak bandara hingga kembali ke tanah air.',
+        comments: []
+      },
+      {
+        id: 'home-3',
+        tag: 'Wisata Halal',
+        title: 'Paket Tour Keluarga Domestik & Mancanegara',
+        date: '12 Desember 2026',
+        image: '',
+        content: 'Nikmati perjalanan halal dengan jaminan kuliner bersertifikat, waktu salat terjaga, dan hotel nyaman untuk keluarga maupun rombongan instansi.',
+        comments: []
+      }
+    ];
+
+    const defaultPackages = [
+      {
+        id: 'pkg-1',
+        name: 'Umrah Reguler Berkah',
+        badge: 'Favorit Jamaah',
+        duration: 'Program 9 Hari',
+        price: 'Rp 28.500.000',
+        priceNote: '*per jamaah (sekamar berempat)',
+        image: '',
+        featured: false,
+        features: [
+          'Tiket pesawat PP & Visa Umrah',
+          'Hotel Bintang 4 Makkah & Madinah',
+          'Makan 3x sehari menu Indonesia',
+          'Muthawif & Air Zamzam 5 Liter'
+        ]
+      },
+      {
+        id: 'pkg-2',
+        name: 'Umrah Plus Turki',
+        badge: 'Paling Laris',
+        duration: 'Program 12 Hari',
+        price: 'Rp 36.900.000',
+        priceNote: '*per jamaah (sekamar berempat)',
+        image: '',
+        featured: true,
+        features: [
+          'Ibadah Umrah + City Tour Istanbul',
+          'Kunjungan Blue Mosque & Hagia Sophia',
+          'Hotel Bintang 4/5 & Transportasi AC',
+          'Fullboard Meals & Bosphorus Cruise'
+        ]
+      },
+      {
+        id: 'pkg-3',
+        name: 'Umrah VIP Ramadan',
+        badge: 'Eksklusif VIP',
+        duration: 'Program 10 Hari',
+        price: 'Rp 42.000.000',
+        priceNote: '*per jamaah (termasuk sahur & buka)',
+        image: '',
+        featured: false,
+        features: [
+          'Hotel Bintang 5 pelataran Masjid',
+          'Kereta Cepat Haramain Makkah–Madinah',
+          'Sahur & Iftar eksklusif di hotel',
+          'Lounge Bandara & Handling VIP'
+        ]
+      },
+      {
+        id: 'pkg-4',
+        name: 'Wisata Halal & Tour',
+        badge: 'Liburan Keluarga',
+        duration: 'Domestik & Mancanegara',
+        price: 'Rp 8.500.000',
+        priceNote: '*sesuai destinasi & jumlah peserta',
+        image: '',
+        featured: false,
+        features: [
+          'Rute Malaysia, Singapura, Thailand & Jepang',
+          'Tour domestik Aceh, Bali & Lombok Halal',
+          'Dijamin makanan halal & waktu salat terjaga',
+          'Cocok untuk rombongan & keluarga'
+        ]
+      }
+    ];
+
+    const defaultPosts = [
+      {
+        id: 'post-1',
+        title: '5 Persiapan Penting Sebelum Berangkat Ibadah Umrah Pertama Kali',
+        category: 'Tips Umrah',
+        date: '20 Desember 2026',
+        image: '',
+        content: 'Menunaikan ibadah Umrah pertama kali tentu menjadi momen yang sangat mengharukan. Agar perjalanan ibadah bersama PT. Jabal Nur Travel Berkah Mandiri berjalan lancar dan khusyuk, ada lima hal penting yang perlu dipersiapkan.\n\n1. Luruskan Niat & Pelajari Manasik: Pahami rukun serta sunnah Umrah agar ibadah lebih tenang.\n2. Jaga Kesehatan Fisik: Mulai rutin berjalan kaki ringan minimal 2 minggu sebelum keberangkatan.\n3. Kelengkapan Dokumen: Pastikan paspor masih berlaku minimal 7 bulan serta dokumen perjalanan tersimpan rapi.\n4. Perlengkapan Pribadi Secukupnya: Bawa pakaian nyaman, obat-obatan pribadi, dan alas kaki yang empuk.\n5. Perbanyak Doa & Istighfar: Siapkan hati dan daftar doa terbaik untuk keluarga serta orang tercinta.',
+        comments: [
+          { name: 'Hj. Rahmawati', date: '21 Des 2026', text: 'MasyaAllah sangat bermanfaat tipsnya. InsyaAllah tahun ini bisa berangkat bareng keluarga.' }
+        ]
+      },
+      {
+        id: 'post-2',
+        title: 'Panduan Singkat Rangkaian Manasik Umrah yang Mudah Dipahami',
+        category: 'Panduan Manasik',
+        date: '15 Desember 2026',
+        image: '',
+        content: 'Bagi jamaah yang baru pertama kali menuju Tanah Suci, memahami urutan rangkaian Umrah sangat membantu meningkatkan kekhusyukan.\n\nUrutan utamanya adalah: (1) Ihram dari Miqat dengan niat Umrah, (2) Tawaf mengelilingi Ka’bah sebanyak 7 putaran, (3) Salat sunnah di belakang Maqam Ibrahim jika memungkinkan, (4) Sa’i antara Bukit Shafa dan Marwah sebanyak 7 kali, dan (5) Tahallul (mencukur atau memotong sebagian rambut).\n\nSeluruh jamaah PT. Jabal Nur Travel Berkah Mandiri akan dibimbing langsung oleh Muthawif berpengalaman selama di Tanah Suci sehingga Anda tidak perlu merasa khawatir.',
+        comments: []
+      },
+      {
+        id: 'post-3',
+        title: 'Info Promo Keberangkatan Umrah & Wisata Halal Musim Liburan 2027',
+        category: 'Promo & Jadwal',
+        date: '10 Desember 2026',
+        image: '',
+        content: 'Alhamdulillah, pendaftaran keberangkatan awal tahun 2027 kini telah resmi dibuka! Tersedia pilihan paket Umrah Reguler Berkah (9 Hari), Umrah Plus Turki (12 Hari), hingga Wisata Halal Domestik & Internasional bersama keluarga.\n\nDapatkan kemudahan konsultasi jadwal, rincian fasilitas hotel dekat masjid, serta penawaran khusus untuk rombongan keluarga atau instansi. Hubungi WhatsApp Admin kami di 085169065170 untuk informasi kuota kursi terbaru.',
+        comments: [
+          { name: 'Budi Santoso', date: '12 Des 2026', text: 'Izin tanya Admin, untuk rombongan 10 orang apakah ada harga khusus? Terima kasih.' }
+        ]
+      }
+    ];
+
+    const defaultSiteConfig = {
+      companyName: 'PT. JABAL NUR TRAVEL BERKAH MANDIRI',
+      shortName: 'PT. JABAL NUR',
+      subName: 'Travel Berkah Mandiri',
+      email: 'ptjabalnurberkahmandiri@gmail.com',
+      whatsapp: '085169065170',
+      address: '',
+      hours: 'Melayani Ibadah Umrah, Haji & Wisata Halal Terpercaya',
+      footerText: 'Mitra perjalanan ibadah Umrah, Haji, dan Wisata Halal yang mengutamakan kenyamanan, keamanan, serta keberkahan bagi setiap jamaah.',
+      heroBadge: 'PT. JABAL NUR TRAVEL BERKAH MANDIRI',
+      heroTitle: 'Wujudkan Perjalanan Ibadah Suci & Wisata Halal Bersama Kami',
+      heroSubtitle: 'Melayani keberangkatan Umrah, Haji, dan Wisata Halal domestik maupun internasional dengan bimbingan profesional, fasilitas terbaik, dan pelayanan penuh kehangatan dari hati ke hati.',
+      heroCta: 'Lihat Paket Unggulan',
+      heroBanner: '',
+      aboutTitle: 'Komitmen Pelayanan Terbaik',
+      aboutDesc: 'PT. Jabal Nur Travel Berkah Mandiri hadir untuk memastikan setiap langkah ibadah dan perjalanan wisata halal Anda berlangsung khusyuk, aman, dan berkesan.',
+      stat1Value: '100%',
+      stat1Label: 'Amanah & Resmi',
+      stat2Value: '24/7',
+      stat2Label: 'Pendampingan',
+      stat3Value: '5★',
+      stat3Label: 'Layanan Nyaman',
+      googleClientId: ''
+    };
+
+    let adminMode = false;
+    let activeAdminEmail = '';
+    let currentAdminTab = 'beranda';
+    let pendingDeleteId = null;
+    let pendingDeleteType = 'post';
+    let secretTapCount = 0;
+    let secretTapTimer = null;
+
+    function getSiteConfig() {
+      try {
+        const raw = localStorage.getItem(SITE_CONFIG_KEY);
+        if (!raw) return { ...defaultSiteConfig };
+        return { ...defaultSiteConfig, ...JSON.parse(raw) };
+      } catch (e) {
+        return { ...defaultSiteConfig };
+      }
+    }
+
+    function saveSiteConfig(cfg) {
+      try {
+        localStorage.setItem(SITE_CONFIG_KEY, JSON.stringify(cfg));
+      } catch (e) {
+        showToast('Gagal menyimpan konfigurasi.');
+      }
+    }
+
+    function isAdminLoggedIn() {
+      return Boolean(activeAdminEmail && isAuthorizedAdminEmail(activeAdminEmail));
+    }
+
+    function loadAdminSession() {
+      try {
+        const saved = normalizeEmail(localStorage.getItem(ADMIN_AUTH_KEY));
+        if (saved && isAuthorizedAdminEmail(saved)) {
+          activeAdminEmail = saved;
+          adminMode = true;
+        } else {
+          localStorage.removeItem(ADMIN_AUTH_KEY);
+          activeAdminEmail = '';
+          adminMode = false;
+        }
+      } catch (e) {
+        activeAdminEmail = '';
+        adminMode = false;
+      }
+      syncAdminUI();
+    }
+
+    function handleSecretLogoTap() {
+      secretTapCount += 1;
+      clearTimeout(secretTapTimer);
+      if (secretTapCount >= 5) {
+        secretTapCount = 0;
+        if (isAdminLoggedIn()) {
+          adminMode = true;
+          syncAdminUI();
+          renderAll();
+        } else {
+          openGoogleLoginModal('');
+        }
+        return;
+      }
+      secretTapTimer = setTimeout(() => { secretTapCount = 0; }, 1800);
+    }
+
+    function checkSecretAdminTrigger() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('admin') === '1' && !isAdminLoggedIn()) {
+          openGoogleLoginModal('');
+        }
+      } catch (e) {}
+    }
+
+    function handleAdminButtonClick() {
+      if (isAdminLoggedIn()) {
+        adminMode = !adminMode;
+        syncAdminUI();
+        renderAll();
+      } else {
+        openGoogleLoginModal('');
+      }
+    }
+
+    function openGoogleLoginModal(errorMsg = '') {
+      const errBox = document.getElementById('loginErrorBox');
+      if (errorMsg) {
+        errBox.textContent = errorMsg;
+        errBox.classList.remove('hidden');
+      } else {
+        errBox.classList.add('hidden');
+      }
+      document.getElementById('googleLoginModal').classList.remove('hidden');
+    }
+
+    function closeGoogleLoginModal() {
+      document.getElementById('googleLoginModal').classList.add('hidden');
+    }
+
+    function completeAdminLogin(email) {
+      const normalized = normalizeEmail(email);
+      if (!isAuthorizedAdminEmail(normalized)) {
+        openGoogleLoginModal('Akses Ditolak: Akun Google tidak diizinkan. Hanya 3 akun Google resmi yang dapat masuk.');
+        return false;
+      }
+      activeAdminEmail = normalized;
+      adminMode = true;
+      try {
+        localStorage.setItem(ADMIN_AUTH_KEY, normalized);
+      } catch (e) {}
+      closeGoogleLoginModal();
+      syncAdminUI();
+      renderAll();
+      showToast(`Login Admin berhasil: ${normalized}`);
+      return true;
+    }
+
+    function submitManualGoogleLogin(e) {
+      e.preventDefault();
+      completeAdminLogin(document.getElementById('loginEmailInput').value);
+    }
+
+    function logoutAdmin() {
+      activeAdminEmail = '';
+      adminMode = false;
+      try {
+        localStorage.removeItem(ADMIN_AUTH_KEY);
+      } catch (e) {}
+      syncAdminUI();
+      renderAll();
+      showToast('Anda telah keluar dari sesi Admin.');
+    }
+
+    function requireAdminAccess() {
+      if (!isAdminLoggedIn()) {
+        openGoogleLoginModal('Akses Ditolak: Akun Google tidak diizinkan. Hanya 3 akun Google resmi yang dapat masuk.');
+        return false;
+      }
+      return true;
+    }
+
+    function syncAdminUI() {
+      const loggedIn = isAdminLoggedIn();
+      const showPanel = loggedIn && adminMode;
+
+      document.querySelectorAll('[data-admin-only]').forEach(el => {
+        el.classList.toggle('hidden', !loggedIn);
+      });
+
+      const panel = document.getElementById('adminPanel');
+      if (panel) panel.classList.toggle('hidden', !showPanel);
+
+      const btnDesktop = document.getElementById('adminToggleBtn');
+      const btnMobile = document.getElementById('adminToggleBtnMobile');
+      const textDesktop = document.getElementById('adminToggleText');
+      const textMobile = document.getElementById('adminToggleTextMobile');
+      const logoutDesktop = document.getElementById('logoutBtnDesktop');
+      const logoutMobile = document.getElementById('logoutBtnMobile');
+
+      if (loggedIn) {
+        btnDesktop.classList.remove('hidden');
+        if (btnMobile) btnMobile.classList.remove('hidden');
+        textDesktop.textContent = showPanel ? 'Admin Mode: ON' : 'Buka Admin';
+        if (textMobile) textMobile.textContent = showPanel ? 'Admin Mode: ON' : 'Buka Admin';
+        btnDesktop.classList.add('bg-gold', 'text-emerald-dark');
+        btnDesktop.classList.remove('text-gold-light');
+        logoutDesktop.classList.remove('hidden');
+        logoutMobile.classList.remove('hidden');
+        document.getElementById('activeAdminEmailText').textContent = activeAdminEmail;
+        populateAdminForms();
+      } else {
+        btnDesktop.classList.add('hidden');
+        if (btnMobile) btnMobile.classList.add('hidden');
+        textDesktop.textContent = 'Login Admin';
+        if (textMobile) textMobile.textContent = 'Login Admin';
+        btnDesktop.classList.remove('bg-gold', 'text-emerald-dark');
+        btnDesktop.classList.add('text-gold-light');
+        logoutDesktop.classList.add('hidden');
+        logoutMobile.classList.add('hidden');
+      }
+    }
+
+    function switchAdminTab(tab) {
+      if (!requireAdminAccess()) return;
+      currentAdminTab = tab;
+      adminMode = true;
+      syncAdminUI();
+
+      const tabMap = {
+        beranda: 'tabBeranda',
+        paket: 'tabPaket',
+        artikel: 'tabArtikel',
+        kontak: 'tabKontak',
+        logo: 'tabLogo',
+        admin: 'tabAdmin'
+      };
+
+      document.querySelectorAll('.admin-tab-pane').forEach(pane => pane.classList.add('hidden'));
+      const activePane = document.getElementById(tabMap[tab] || 'tabBeranda');
+      if (activePane) activePane.classList.remove('hidden');
+
+      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+        const isCurrent = btn.dataset.adminTab === tab;
+        btn.classList.toggle('bg-emerald-deep', isCurrent);
+        btn.classList.toggle('text-gold-light', isCurrent);
+        btn.classList.toggle('bg-emerald-soft', !isCurrent);
+        btn.classList.toggle('text-emerald-deep', !isCurrent);
+      });
+
+      renderAdminLists();
+      document.getElementById('adminPanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    const openAdminTab = switchAdminTab;
+
+    function populateAdminForms() {
+      const cfg = getSiteConfig();
+      document.getElementById('heroBadgeInput').value = cfg.heroBadge;
+      document.getElementById('heroCtaInput').value = cfg.heroCta;
+      document.getElementById('heroTitleInput').value = cfg.heroTitle;
+      document.getElementById('heroSubtitleInput').value = cfg.heroSubtitle;
+      document.getElementById('aboutTitleInput').value = cfg.aboutTitle;
+      document.getElementById('aboutDescInput').value = cfg.aboutDesc;
+      document.getElementById('heroBannerInput').value = cfg.heroBanner || '';
+      document.getElementById('stat1ValueInput').value = cfg.stat1Value || '100%';
+      document.getElementById('stat1LabelInput').value = cfg.stat1Label || 'Amanah & Resmi';
+      document.getElementById('stat2ValueInput').value = cfg.stat2Value || '24/7';
+      document.getElementById('stat2LabelInput').value = cfg.stat2Label || 'Pendampingan';
+      document.getElementById('stat3ValueInput').value = cfg.stat3Value || '5★';
+      document.getElementById('stat3LabelInput').value = cfg.stat3Label || 'Layanan Nyaman';
+
+      document.getElementById('contactCompanyInput').value = cfg.companyName;
+      document.getElementById('contactEmailInput').value = cfg.email;
+      document.getElementById('contactWaInput').value = cfg.whatsapp;
+      document.getElementById('contactHoursInput').value = cfg.hours;
+      document.getElementById('contactAddressInput').value = cfg.address || '';
+      document.getElementById('contactFooterInput').value = cfg.footerText;
+      document.getElementById('gisClientIdInput').value = cfg.googleClientId || '';
+      renderAdminLists();
+    }
+
+    function renderAdminLists() {
+      const ul = document.getElementById('allowlistRender');
+      if (ul) {
+        ul.innerHTML = getAllowlist().map(email => `
+          <li class="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-gold/25">
+            <span class="font-medium text-emerald-deep break-all flex items-center gap-2">
+              <i class="fa-brands fa-google text-gold-dark"></i>
+              ${escapeHtml(email)}
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-soft text-emerald-deep text-[10px] font-bold ml-2 shrink-0">Aktif</span>
+          </li>`).join('');
+      }
+
+      const homeList = document.getElementById('adminHomePostsList');
+      if (homeList) {
+        homeList.innerHTML = loadHomePosts().map(p => `
+          <div class="flex flex-wrap items-center justify-between gap-3 p-3 bg-white">
+            <div>
+              <p class="font-bold text-xs sm:text-sm text-emerald-deep">${escapeHtml(p.title)}</p>
+              <p class="text-[11px] text-charcoal/60">${escapeHtml(p.tag || 'Sorotan')} • ${escapeHtml(p.date)}</p>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" onclick="openHomePostModal('${p.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-soft text-emerald-deep text-xs font-bold">Edit</button>
+              <button type="button" onclick="confirmDeleteHomePost('${p.id}')" class="px-3 py-1.5 rounded-lg bg-red-50 text-red-600 text-xs font-bold">Hapus</button>
+            </div>
+          </div>`).join('');
+      }
+
+      const pkgList = document.getElementById('adminPackagesList');
+      if (pkgList) {
+        pkgList.innerHTML = loadPackages().map(p => `
+          <div class="flex flex-wrap items-center justify-between gap-3 p-3.5 bg-white">
+            <div>
+              <p class="font-bold text-sm text-emerald-deep">${escapeHtml(p.name)} <span class="text-xs font-normal text-charcoal/60">(${escapeHtml(p.duration)})</span></p>
+              <p class="text-xs text-gold-dark font-semibold">${escapeHtml(p.price)}</p>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" onclick="openPackageModal('${p.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-soft text-emerald-deep text-xs font-bold">Edit</button>
+              <button type="button" onclick="confirmDeletePackage('${p.id}')" class="px-3 py-1.5 rounded-lg bg-red-50 text-red-600 text-xs font-bold">Hapus</button>
+            </div>
+          </div>`).join('');
+      }
+
+      const postList = document.getElementById('adminPostsList');
+      if (postList) {
+        postList.innerHTML = loadPosts().map(p => `
+          <div class="flex flex-wrap items-center justify-between gap-3 p-3.5 bg-white">
+            <div>
+              <p class="font-bold text-sm text-emerald-deep">${escapeHtml(p.title)}</p>
+              <p class="text-xs text-charcoal/60">${escapeHtml(p.category)} • ${escapeHtml(p.date)}</p>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" onclick="openPostModal('${p.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-soft text-emerald-deep text-xs font-bold">Edit</button>
+              <button type="button" onclick="confirmDeletePost('${p.id}')" class="px-3 py-1.5 rounded-lg bg-red-50 text-red-600 text-xs font-bold">Hapus</button>
+            </div>
+          </div>`).join('');
+      }
+    }
+
+    function saveGisClientId(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const cfg = getSiteConfig();
+      cfg.googleClientId = document.getElementById('gisClientIdInput').value.trim();
+      saveSiteConfig(cfg);
+      showToast('Google Client ID disimpan.');
+    }
+
+    function saveHeroSettings(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const cfg = getSiteConfig();
+      cfg.heroBadge = document.getElementById('heroBadgeInput').value.trim();
+      cfg.heroCta = document.getElementById('heroCtaInput').value.trim();
+      cfg.heroTitle = document.getElementById('heroTitleInput').value.trim();
+      cfg.heroSubtitle = document.getElementById('heroSubtitleInput').value.trim();
+      cfg.aboutTitle = document.getElementById('aboutTitleInput').value.trim();
+      cfg.aboutDesc = document.getElementById('aboutDescInput').value.trim();
+      cfg.heroBanner = normalizeImageUrl(document.getElementById('heroBannerInput').value);
+      cfg.stat1Value = document.getElementById('stat1ValueInput').value.trim() || '100%';
+      cfg.stat1Label = document.getElementById('stat1LabelInput').value.trim() || 'Amanah & Resmi';
+      cfg.stat2Value = document.getElementById('stat2ValueInput').value.trim() || '24/7';
+      cfg.stat2Label = document.getElementById('stat2LabelInput').value.trim() || 'Pendampingan';
+      cfg.stat3Value = document.getElementById('stat3ValueInput').value.trim() || '5★';
+      cfg.stat3Label = document.getElementById('stat3LabelInput').value.trim() || 'Layanan Nyaman';
+      saveSiteConfig(cfg);
+      renderAll();
+      showToast('Pengaturan Beranda & Tentang Kami disimpan.');
+    }
+
+    function saveContactSettings(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const cfg = getSiteConfig();
+      cfg.companyName = document.getElementById('contactCompanyInput').value.trim();
+      cfg.email = document.getElementById('contactEmailInput').value.trim();
+      cfg.whatsapp = document.getElementById('contactWaInput').value.trim();
+      cfg.hours = document.getElementById('contactHoursInput').value.trim();
+      cfg.address = document.getElementById('contactAddressInput').value.trim();
+      cfg.footerText = document.getElementById('contactFooterInput').value.trim();
+      saveSiteConfig(cfg);
+      renderAll();
+      showToast('Kontak & Footer resmi diperbarui.');
+    }
+
+    function formatWaDigits(phone) {
+      const digits = String(phone || '085169065170').replace(/\D/g, '');
+      if (digits.startsWith('0')) return '62' + digits.slice(1);
+      return digits || '6285169065170';
+    }
+
+    function applySiteConfigToUI() {
+      const cfg = getSiteConfig();
+      const waDigits = formatWaDigits(cfg.whatsapp);
+      const waBaseUrl = `https://wa.me/${waDigits}`;
+
+      document.getElementById('topbarEmailText').textContent = cfg.email;
+      document.getElementById('topbarEmailLink').href = `mailto:${cfg.email}`;
+      document.getElementById('topbarWaText').textContent = `WA Admin: ${cfg.whatsapp}`;
+      document.getElementById('topbarWaLink').href = waBaseUrl;
+      document.getElementById('topbarHoursText').textContent = cfg.hours;
+
+      document.getElementById('navWaBtn').href = `${waBaseUrl}?text=Assalamu'alaikum%20Admin%20${encodeURIComponent(cfg.companyName)},%20saya%20ingin%20konsultasi%20paket%20Umrah%20%26%20Tour.`;
+      document.getElementById('mobileWaBtn').href = `${waBaseUrl}?text=Assalamu'alaikum%20Admin%20${encodeURIComponent(cfg.companyName)},%20saya%20ingin%20konsultasi%20paket%20Umrah%20%26%20Tour.`;
+      document.getElementById('heroWaBtn').href = `${waBaseUrl}?text=Assalamu'alaikum%20Admin%20${encodeURIComponent(cfg.companyName)},%20saya%20ingin%20tanya%20jadwal%20keberangkatan.`;
+      document.getElementById('floatingWaBtn').href = `${waBaseUrl}?text=Assalamu'alaikum%20Admin%20${encodeURIComponent(cfg.companyName)},%20saya%20ingin%20bertanya%20mengenai%20paket%20travel.`;
+
+      document.getElementById('heroBadgeText').textContent = cfg.heroBadge;
+      document.getElementById('heroTitleText').textContent = cfg.heroTitle;
+      document.getElementById('heroSubtitleText').textContent = cfg.heroSubtitle;
+      document.getElementById('heroCtaText').textContent = cfg.heroCta;
+      document.getElementById('aboutTitleText').textContent = cfg.aboutTitle;
+      document.getElementById('aboutDescText').textContent = cfg.aboutDesc;
+      document.getElementById('stat1Value').textContent = cfg.stat1Value || '100%';
+      document.getElementById('stat1Label').textContent = cfg.stat1Label || 'Amanah & Resmi';
+      document.getElementById('stat2Value').textContent = cfg.stat2Value || '24/7';
+      document.getElementById('stat2Label').textContent = cfg.stat2Label || 'Pendampingan';
+      document.getElementById('stat3Value').textContent = cfg.stat3Value || '5★';
+      document.getElementById('stat3Label').textContent = cfg.stat3Label || 'Layanan Nyaman';
+
+      const bannerImg = document.getElementById('heroBannerBg');
+      if (cfg.heroBanner) {
+        bannerImg.src = cfg.heroBanner;
+        bannerImg.classList.remove('hidden');
+      } else {
+        bannerImg.classList.add('hidden');
+      }
+
+      document.getElementById('contactCompanyInline').textContent = cfg.companyName;
+      document.getElementById('contactWaDisplay').textContent = cfg.whatsapp;
+      document.getElementById('contactWaCard').href = waBaseUrl;
+      document.getElementById('contactEmailDisplay').textContent = cfg.email;
+      document.getElementById('contactEmailCard').href = `mailto:${cfg.email}`;
+
+      const addrEl = document.getElementById('contactAddressText');
+      if (cfg.address) {
+        addrEl.textContent = `Alamat Kantor: ${cfg.address}`;
+        addrEl.classList.remove('hidden');
+      } else {
+        addrEl.classList.add('hidden');
+      }
+
+      document.getElementById('footerDescText').textContent = cfg.footerText;
+      document.getElementById('footerWaLink').textContent = `${cfg.whatsapp} (Admin WA)`;
+      document.getElementById('footerWaLink').href = waBaseUrl;
+      document.getElementById('footerEmailLink').textContent = cfg.email;
+      document.getElementById('footerEmailLink').href = `mailto:${cfg.email}`;
+    }
+
+    function loadHomePosts() {
+      try {
+        const raw = localStorage.getItem(HOME_POSTS_KEY);
+        if (!raw) {
+          localStorage.setItem(HOME_POSTS_KEY, JSON.stringify(defaultHomePosts));
+          return [...defaultHomePosts];
+        }
+        return JSON.parse(raw);
+      } catch (e) {
+        return [...defaultHomePosts];
+      }
+    }
+
+    function saveHomePostsToStorage(posts) {
+      try { localStorage.setItem(HOME_POSTS_KEY, JSON.stringify(posts)); } catch (e) { showToast('Gagal menyimpan postingan beranda.'); }
+    }
+
+    function renderHomePosts() {
+      const posts = loadHomePosts();
+      const grid = document.getElementById('homePostsGrid');
+      if (!grid) return;
+      const canEdit = isAdminLoggedIn() && adminMode;
+
+      if (!posts.length) {
+        grid.innerHTML = `<div class="col-span-full text-center text-ivory/75 text-sm py-6">Belum ada postingan beranda.</div>`;
+        return;
+      }
+
+      grid.innerHTML = posts.map(post => {
+        const count = (post.comments || []).length;
+        const adminBtns = canEdit ? `
+          <div class="flex gap-2 mt-3 pt-3 border-t border-white/15">
+            <button onclick="openHomePostModal('${post.id}')" class="flex-1 py-1.5 rounded-lg bg-gold/20 text-gold-light hover:bg-gold hover:text-emerald-dark text-xs font-bold transition">Edit</button>
+            <button onclick="confirmDeleteHomePost('${post.id}')" class="flex-1 py-1.5 rounded-lg bg-red-500/20 text-red-200 hover:bg-red-600 hover:text-white text-xs font-bold transition">Hapus</button>
+          </div>` : '';
+
+        return `
+          <div class="bg-emerald-deep/90 border border-gold/25 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              ${post.image ? `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.title)}" onerror="this.classList.add('hidden')" class="w-full h-32 object-cover rounded-xl mb-3">` : ''}
+              <div class="flex items-center justify-between gap-2 text-[11px] text-gold-light mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-gold/15 border border-gold/30 font-semibold">${escapeHtml(post.tag || 'Sorotan')}</span>
+                <span class="text-ivory/60">${escapeHtml(post.date)}</span>
+              </div>
+              <h3 onclick="openReadModal('${post.id}', 'home')" class="font-serif text-lg font-bold text-white hover:text-gold-light cursor-pointer transition mb-2">${escapeHtml(post.title)}</h3>
+              <p class="text-xs sm:text-sm text-ivory/80 leading-relaxed line-clamp-3">${escapeHtml(post.content)}</p>
+            </div>
+            <div class="mt-4">
+              <button onclick="openReadModal('${post.id}', 'home')" class="text-xs font-bold text-gold-light hover:underline">Baca &amp; Komentar (${count})</button>
+              ${adminBtns}
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function openHomePostModal(postId = '') {
+      if (!requireAdminAccess()) return;
+      document.getElementById('editHomePostId').value = postId;
+      if (postId) {
+        const post = loadHomePosts().find(p => p.id === postId);
+        if (!post) return;
+        document.getElementById('homePostModalTitle').textContent = 'Edit Postingan Beranda';
+        document.getElementById('homePostTitle').value = post.title;
+        document.getElementById('homePostTag').value = post.tag || '';
+        document.getElementById('homePostImage').value = post.image || '';
+        document.getElementById('homePostContent').value = post.content;
+      } else {
+        document.getElementById('homePostModalTitle').textContent = 'Tambah Postingan Beranda';
+        document.getElementById('homePostTitle').value = '';
+        document.getElementById('homePostTag').value = 'Info Terbaru';
+        document.getElementById('homePostImage').value = '';
+        document.getElementById('homePostContent').value = '';
+      }
+      document.getElementById('homePostModal').classList.remove('hidden');
+    }
+
+    function closeHomePostModal() { document.getElementById('homePostModal').classList.add('hidden'); }
+
+    function saveHomePost(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const editId = document.getElementById('editHomePostId').value;
+      const data = {
+        title: document.getElementById('homePostTitle').value.trim(),
+        tag: document.getElementById('homePostTag').value.trim() || 'Sorotan',
+        image: normalizeImageUrl(document.getElementById('homePostImage').value),
+        content: document.getElementById('homePostContent').value.trim()
+      };
+      const posts = loadHomePosts();
+      const today = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+      if (editId) {
+        const idx = posts.findIndex(p => p.id === editId);
+        if (idx !== -1) posts[idx] = { ...posts[idx], ...data };
+        showToast('Postingan beranda diperbarui.');
+      } else {
+        posts.unshift({ id: 'home-' + Date.now(), date: today, comments: [], ...data });
+        showToast('Postingan beranda ditambahkan.');
+      }
+      saveHomePostsToStorage(posts);
+      closeHomePostModal();
+      renderAll();
+    }
+
+    function confirmDeleteHomePost(postId) {
+      if (!requireAdminAccess()) return;
+      pendingDeleteId = postId;
+      pendingDeleteType = 'home';
+      document.getElementById('confirmDeleteModal').classList.remove('hidden');
+    }
+
+    function loadPackages() {
+      try {
+        const raw = localStorage.getItem(PACKAGES_KEY);
+        if (!raw) {
+          localStorage.setItem(PACKAGES_KEY, JSON.stringify(defaultPackages));
+          return [...defaultPackages];
+        }
+        return JSON.parse(raw);
+      } catch (e) {
+        return [...defaultPackages];
+      }
+    }
+
+    function savePackagesToStorage(pkgs) {
+      try { localStorage.setItem(PACKAGES_KEY, JSON.stringify(pkgs)); } catch (e) { showToast('Gagal menyimpan data paket.'); }
+    }
+
+    function renderPackages() {
+      const pkgs = loadPackages();
+      const grid = document.getElementById('packagesGrid');
+      const select = document.getElementById('waService');
+      const waDigits = formatWaDigits(getSiteConfig().whatsapp);
+      const canEdit = isAdminLoggedIn() && adminMode;
+
+      if (select) {
+        select.innerHTML = pkgs.map(p => `<option value="${escapeHtml(p.name)} (${escapeHtml(p.duration)})">${escapeHtml(p.name)} (${escapeHtml(p.duration)})</option>`).join('') +
+          `<option value="Konsultasi Haji / Lainnya">Konsultasi Haji / Lainnya</option>`;
+      }
+
+      if (!grid) return;
+      if (!pkgs.length) {
+        grid.innerHTML = `<div class="col-span-full bg-white rounded-3xl p-10 text-center border border-gold/20 text-sm text-charcoal/70">Belum ada paket tersedia.</div>`;
+        return;
+      }
+
+      grid.innerHTML = pkgs.map(pkg => {
+        const features = Array.isArray(pkg.features) ? pkg.features : [];
+        const borderClass = pkg.featured ? 'border-2 border-gold shadow-lg' : 'border border-gold/25 shadow-sm';
+        const headerBg = pkg.featured ? 'bg-gradient-to-br from-emerald-deep to-emerald-dark' : 'bg-emerald-deep';
+        const badgeClass = pkg.featured ? 'bg-gold text-emerald-dark font-bold' : 'bg-gold/20 border border-gold/50 text-gold-light font-semibold';
+        const ctaBtnClass = pkg.featured ? 'gold-btn text-emerald-dark' : 'bg-emerald-deep hover:bg-emerald-mid text-white';
+        const waText = encodeURIComponent(`Assalamu'alaikum Admin, saya tertarik dengan paket *${pkg.name} (${pkg.duration})*. Mohon info jadwal & detailnya.`);
+
+        const adminBtns = canEdit ? `
+          <div class="flex gap-2 mt-3 pt-3 border-t border-gray-100">
+            <button onclick="openPackageModal('${pkg.id}')" class="flex-1 py-1.5 rounded-xl bg-emerald-soft text-emerald-deep hover:bg-emerald-deep hover:text-white text-xs font-bold transition">Edit</button>
+            <button onclick="confirmDeletePackage('${pkg.id}')" class="flex-1 py-1.5 rounded-xl bg-red-50 text-red-600 hover:bg-red-600 hover:text-white text-xs font-bold transition">Hapus</button>
+          </div>` : '';
+
+        return `
+          <div class="bg-white rounded-3xl overflow-hidden ${borderClass} card-hover flex flex-col">
+            <div class="${headerBg} text-white p-6 relative">
+              ${pkg.image ? `<img src="${escapeHtml(pkg.image)}" alt="${escapeHtml(pkg.name)}" onerror="this.classList.add('hidden')" class="w-full h-36 object-cover rounded-2xl mb-4">` : ''}
+              <span class="inline-block px-3 py-1 rounded-full ${badgeClass} text-[11px] mb-3">${escapeHtml(pkg.badge || 'Paket Travel')}</span>
+              <h3 class="font-serif text-xl font-bold">${escapeHtml(pkg.name)}</h3>
+              <p class="text-xs text-ivory/75 mt-1"><i class="fa-regular fa-clock text-gold mr-1.5"></i>${escapeHtml(pkg.duration)}</p>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="mb-5 pb-4 border-b border-gray-100">
+                  <p class="text-xs text-charcoal/60">Mulai dari</p>
+                  <p class="font-serif text-2xl font-bold text-emerald-deep">${escapeHtml(pkg.price)}</p>
+                  <p class="text-[11px] text-charcoal/55">${escapeHtml(pkg.priceNote || '*per jamaah')}</p>
+                </div>
+                <ul class="space-y-2.5 text-sm text-charcoal/80 mb-6">
+                  ${features.map(f => `<li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-gold-dark mt-1"></i><span>${escapeHtml(f)}</span></li>`).join('')}
+                </ul>
+              </div>
+              <div>
+                <a href="https://wa.me/${waDigits}?text=${waText}" target="_blank" rel="noopener" class="${ctaBtnClass} w-full py-3 rounded-full text-xs font-bold flex items-center justify-center gap-2 transition">
+                  <i class="fa-brands fa-whatsapp text-sm"></i>
+                  Pesan via WhatsApp
+                </a>
+                ${adminBtns}
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function openPackageModal(pkgId = '') {
+      if (!requireAdminAccess()) return;
+      document.getElementById('editPackageId').value = pkgId;
+      if (pkgId) {
+        const pkg = loadPackages().find(p => p.id === pkgId);
+        if (!pkg) return;
+        document.getElementById('packageModalTitle').textContent = 'Edit Paket';
+        document.getElementById('pkgName').value = pkg.name;
+        document.getElementById('pkgBadge').value = pkg.badge || '';
+        document.getElementById('pkgDuration').value = pkg.duration;
+        document.getElementById('pkgPrice').value = pkg.price;
+        document.getElementById('pkgPriceNote').value = pkg.priceNote || '';
+        document.getElementById('pkgImage').value = pkg.image || '';
+        document.getElementById('pkgFeatures').value = (pkg.features || []).join('\n');
+        document.getElementById('pkgFeatured').checked = Boolean(pkg.featured);
+      } else {
+        document.getElementById('packageModalTitle').textContent = 'Tambah Paket Baru';
+        document.getElementById('pkgName').value = '';
+        document.getElementById('pkgBadge').value = 'Paket Baru';
+        document.getElementById('pkgDuration').value = '';
+        document.getElementById('pkgPrice').value = '';
+        document.getElementById('pkgPriceNote').value = '*per jamaah';
+        document.getElementById('pkgImage').value = '';
+        document.getElementById('pkgFeatures').value = '';
+        document.getElementById('pkgFeatured').checked = false;
+      }
+      document.getElementById('packageModal').classList.remove('hidden');
+    }
+
+    function closePackageModal() { document.getElementById('packageModal').classList.add('hidden'); }
+
+    function savePackage(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const editId = document.getElementById('editPackageId').value;
+      const data = {
+        name: document.getElementById('pkgName').value.trim(),
+        badge: document.getElementById('pkgBadge').value.trim() || 'Paket Travel',
+        duration: document.getElementById('pkgDuration').value.trim(),
+        price: document.getElementById('pkgPrice').value.trim(),
+        priceNote: document.getElementById('pkgPriceNote').value.trim(),
+        image: normalizeImageUrl(document.getElementById('pkgImage').value),
+        features: document.getElementById('pkgFeatures').value.split('\n').map(s => s.trim()).filter(Boolean),
+        featured: document.getElementById('pkgFeatured').checked
+      };
+      const pkgs = loadPackages();
+      if (editId) {
+        const idx = pkgs.findIndex(p => p.id === editId);
+        if (idx !== -1) pkgs[idx] = { ...pkgs[idx], ...data };
+        showToast('Paket berhasil diperbarui.');
+      } else {
+        pkgs.push({ id: 'pkg-' + Date.now(), ...data });
+        showToast('Paket baru berhasil ditambahkan.');
+      }
+      savePackagesToStorage(pkgs);
+      closePackageModal();
+      renderAll();
+    }
+
+    function confirmDeletePackage(pkgId) {
+      if (!requireAdminAccess()) return;
+      pendingDeleteId = pkgId;
+      pendingDeleteType = 'package';
+      document.getElementById('confirmDeleteModal').classList.remove('hidden');
+    }
+
+    function exportBackupJson() {
+      if (!requireAdminAccess()) return;
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        siteConfig: getSiteConfig(),
+        homePosts: loadHomePosts(),
+        packages: loadPackages(),
+        posts: loadPosts(),
+        logo: localStorage.getItem(LOGO_STORAGE_KEY) || ''
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'jabal-nur-travel-backup.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Backup JSON berhasil diunduh.');
+    }
+
+    function importBackupJson(event) {
+      if (!requireAdminAccess()) return;
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (data.siteConfig) saveSiteConfig({ ...defaultSiteConfig, ...data.siteConfig });
+          if (Array.isArray(data.homePosts)) saveHomePostsToStorage(data.homePosts);
+          if (Array.isArray(data.packages)) savePackagesToStorage(data.packages);
+          if (Array.isArray(data.posts)) savePostsToStorage(data.posts);
+          if (typeof data.logo === 'string') localStorage.setItem(LOGO_STORAGE_KEY, data.logo);
+          renderAll();
+          populateAdminForms();
+          showToast('Backup JSON berhasil dipulihkan.');
+        } catch (err) {
+          showToast('File JSON tidak valid.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetAllDefault() {
+      if (!requireAdminAccess()) return;
+      const cfg = getSiteConfig();
+      saveSiteConfig({ ...defaultSiteConfig, googleClientId: cfg.googleClientId || '' });
+      saveHomePostsToStorage(defaultHomePosts);
+      savePackagesToStorage(defaultPackages);
+      savePostsToStorage(defaultPosts);
+      localStorage.setItem(LOGO_STORAGE_KEY, DEFAULT_DRIVE_LOGO);
+      renderAll();
+      populateAdminForms();
+      showToast('Data website dikembalikan ke default.');
+    }
+
+    function extractDriveId(url) {
+      const m = String(url || '').match(/(?:drive\.google\.com\/file\/d\/|id=|googleusercontent\.com\/d\/)([a-zA-Z0-9_-]+)/);
+      return m ? m[1] : '';
+    }
+
+    function normalizeImageUrl(url) {
+      const trimmed = (url || '').trim();
+      const driveId = extractDriveId(trimmed);
+      return driveId ? `https://lh3.googleusercontent.com/d/${driveId}` : trimmed;
+    }
+
+    function buildLogoCandidates(src) {
+      if (!src) return [];
+      if (src.startsWith('data:')) return [src];
+      const driveId = extractDriveId(src);
+      if (!driveId) return [src];
+      return [
+        `https://lh3.googleusercontent.com/d/${driveId}`,
+        `https://drive.google.com/uc?export=view&id=${driveId}`,
+        `https://drive.google.com/thumbnail?id=${driveId}&sz=w512`
+      ];
+    }
+
+    function applyLogoToUI(src) {
+      const headerImg = document.getElementById('brandLogoImg');
+      const headerSvg = document.getElementById('brandLogoSvg');
+      const footerImg = document.getElementById('footerLogoImg');
+      const favicon = document.getElementById('faviconLink');
+      const candidates = buildLogoCandidates(src);
+
+      if (candidates.length > 0) {
+        headerImg.dataset.candidates = JSON.stringify(candidates);
+        headerImg.dataset.retryIdx = '0';
+        headerImg.src = candidates[0];
+        headerImg.classList.remove('hidden');
+        headerSvg.classList.add('hidden');
+        if (footerImg) {
+          footerImg.dataset.candidates = JSON.stringify(candidates);
+          footerImg.dataset.retryIdx = '0';
+          footerImg.src = candidates[0];
+          footerImg.classList.remove('hidden');
+          if (footerImg.nextElementSibling) footerImg.nextElementSibling.style.display = 'none';
+        }
+        if (favicon) favicon.href = candidates[0];
+      } else {
+        handleLogoFallback(headerImg);
+      }
+    }
+
+    function handleLogoFallback(imgEl) {
+      if (imgEl && imgEl.dataset && imgEl.dataset.candidates) {
+        try {
+          const candidates = JSON.parse(imgEl.dataset.candidates);
+          const nextIdx = (parseInt(imgEl.dataset.retryIdx || '0', 10) || 0) + 1;
+          if (nextIdx < candidates.length) {
+            imgEl.dataset.retryIdx = String(nextIdx);
+            imgEl.src = candidates[nextIdx];
+            return;
+          }
+        } catch (e) {}
+      }
+      const headerImg = document.getElementById('brandLogoImg');
+      const headerSvg = document.getElementById('brandLogoSvg');
+      const footerImg = document.getElementById('footerLogoImg');
+      if (headerImg) headerImg.classList.add('hidden');
+      if (headerSvg) headerSvg.classList.remove('hidden');
+      if (footerImg) {
+        footerImg.classList.add('hidden');
+        if (footerImg.nextElementSibling) footerImg.nextElementSibling.style.display = 'inline-block';
+      }
+    }
+
+    function loadSavedLogo() {
+      try {
+        const saved = localStorage.getItem(LOGO_STORAGE_KEY);
+        const logoSrc = saved !== null ? saved : DEFAULT_DRIVE_LOGO;
+        const input = document.getElementById('logoUrlInput');
+        if (input) input.value = saved && !saved.startsWith('data:') ? saved : (saved === null ? DEFAULT_DRIVE_LOGO : '');
+        applyLogoToUI(logoSrc);
+      } catch (e) {
+        handleLogoFallback();
+      }
+    }
+
+    function handleLogoFileUpload(event) {
+      if (!requireAdminAccess()) return;
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      if (file.size > 2 * 1024 * 1024) {
+        showToast('Ukuran logo maksimal 2 MB.');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        localStorage.setItem(LOGO_STORAGE_KEY, e.target.result);
+        applyLogoToUI(e.target.result);
+        showToast('Logo berhasil diunggah!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveLogoSettings(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const normalized = normalizeImageUrl(document.getElementById('logoUrlInput').value);
+      localStorage.setItem(LOGO_STORAGE_KEY, normalized);
+      document.getElementById('logoUrlInput').value = normalized;
+      applyLogoToUI(normalized);
+      showToast('Logo & Favicon website diperbarui!');
+    }
+
+    function resetLogoDefault() {
+      if (!requireAdminAccess()) return;
+      localStorage.setItem(LOGO_STORAGE_KEY, '');
+      document.getElementById('logoUrlInput').value = '';
+      document.getElementById('logoFileInput').value = '';
+      handleLogoFallback();
+      showToast('Logo dikembalikan ke emblem SVG emas-zamrud.');
+    }
+
+    function loadPosts() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(defaultPosts));
+          return [...defaultPosts];
+        }
+        return JSON.parse(raw);
+      } catch (e) {
+        return [...defaultPosts];
+      }
+    }
+
+    function savePostsToStorage(posts) {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(posts)); } catch (e) { showToast('Penyimpanan browser penuh.'); }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function renderPosts() {
+      const posts = loadPosts();
+      const grid = document.getElementById('postsGrid');
+      const canEdit = isAdminLoggedIn() && adminMode;
+
+      if (!posts.length) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-3xl p-12 text-center border border-gold/20">
+            <i class="fa-regular fa-newspaper text-4xl text-gold mb-3"></i>
+            <p class="font-serif text-xl font-bold text-emerald-deep">Belum ada postingan</p>
+            <p class="text-sm text-charcoal/65 mt-1 mb-5">Login Admin untuk membuat artikel pertama.</p>
+            ${isAdminLoggedIn() ? '<button onclick="openPostModal()" class="gold-btn px-6 py-2.5 rounded-full text-emerald-dark font-bold text-xs">+ Buat Postingan Baru</button>' : ''}
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = posts.map(post => {
+        const excerpt = post.content.replace(/\n+/g, ' ').slice(0, 120) + (post.content.length > 120 ? '...' : '');
+        const commentCount = (post.comments || []).length;
+
+        const mediaBlock = post.image
+          ? `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.title)}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-48 object-cover">
+             <div style="display:none" class="w-full h-48 islamic-pattern items-center justify-center"><i class="fa-solid fa-mosque text-5xl text-gold/80"></i></div>`
+          : `<div class="w-full h-48 islamic-pattern flex flex-col items-center justify-center px-6 text-center">
+               <i class="fa-solid fa-mosque text-4xl text-gold mb-2"></i>
+               <span class="text-[11px] tracking-[0.18em] uppercase text-gold-light/90 font-medium">${escapeHtml(post.category)}</span>
+             </div>`;
+
+        const adminButtons = canEdit ? `
+          <div class="flex items-center gap-2 pt-3 mt-3 border-t border-gray-100">
+            <button onclick="openPostModal('${post.id}')" class="flex-1 py-2 rounded-xl bg-emerald-soft text-emerald-deep hover:bg-emerald-deep hover:text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+              <i class="fa-regular fa-pen-to-square"></i> Edit
+            </button>
+            <button onclick="confirmDeletePost('${post.id}')" class="flex-1 py-2 rounded-xl bg-red-50 text-red-600 hover:bg-red-600 hover:text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+              <i class="fa-regular fa-trash-can"></i> Hapus
+            </button>
+          </div>` : '';
+
+        return `
+          <article class="bg-white rounded-3xl overflow-hidden border border-gold/20 shadow-sm card-hover flex flex-col">
+            <div class="relative cursor-pointer" onclick="openReadModal('${post.id}')">
+              ${mediaBlock}
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-emerald-dark/85 backdrop-blur-sm border border-gold/40 text-gold-light text-[11px] font-semibold">
+                ${escapeHtml(post.category)}
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-4 text-[11px] text-charcoal/55 mb-2.5">
+                  <span><i class="fa-regular fa-calendar mr-1 text-gold-dark"></i>${escapeHtml(post.date)}</span>
+                  <span><i class="fa-regular fa-comment mr-1 text-gold-dark"></i>${commentCount} Komentar</span>
+                </div>
+                <h3 onclick="openReadModal('${post.id}')" class="font-serif text-lg font-bold text-emerald-deep hover:text-gold-dark transition cursor-pointer leading-snug mb-2.5">
+                  ${escapeHtml(post.title)}
+                </h3>
+                <p class="text-sm text-charcoal/70 leading-relaxed mb-4">${escapeHtml(excerpt)}</p>
+              </div>
+              <div>
+                <button onclick="openReadModal('${post.id}')" class="text-xs font-bold text-emerald-deep hover:text-gold-dark inline-flex items-center gap-1.5 transition">
+                  Baca Selengkapnya &amp; Komentar
+                  <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                </button>
+                ${adminButtons}
+              </div>
+            </div>
+          </article>`;
+      }).join('');
+    }
+
+    function openPostModal(postId = '') {
+      if (!requireAdminAccess()) return;
+      document.getElementById('editPostId').value = postId;
+      if (postId) {
+        const post = loadPosts().find(p => p.id === postId);
+        if (!post) return;
+        document.getElementById('postModalTitle').textContent = 'Edit Postingan';
+        document.getElementById('postTitle').value = post.title;
+        document.getElementById('postCategory').value = post.category;
+        document.getElementById('postImage').value = post.image || '';
+        document.getElementById('postContent').value = post.content;
+      } else {
+        document.getElementById('postModalTitle').textContent = 'Buat Postingan Baru';
+        document.getElementById('postTitle').value = '';
+        document.getElementById('postCategory').value = 'Tips Umrah';
+        document.getElementById('postImage').value = '';
+        document.getElementById('postContent').value = '';
+      }
+      document.getElementById('postModal').classList.remove('hidden');
+    }
+
+    function closePostModal() { document.getElementById('postModal').classList.add('hidden'); }
+
+    function savePost(e) {
+      e.preventDefault();
+      if (!requireAdminAccess()) return;
+      const editId = document.getElementById('editPostId').value;
+      const title = document.getElementById('postTitle').value.trim();
+      const category = document.getElementById('postCategory').value;
+      const image = normalizeImageUrl(document.getElementById('postImage').value);
+      const content = document.getElementById('postContent').value.trim();
+      if (!title || !content) return;
+
+      const posts = loadPosts();
+      const today = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+      if (editId) {
+        const idx = posts.findIndex(p => p.id === editId);
+        if (idx !== -1) posts[idx] = { ...posts[idx], title, category, image, content };
+        showToast('Postingan berhasil diperbarui!');
+      } else {
+        posts.unshift({ id: 'post-' + Date.now(), title, category, date: today, image, content, comments: [] });
+        showToast('Postingan baru berhasil diterbitkan!');
+      }
+      savePostsToStorage(posts);
+      closePostModal();
+      renderAll();
+    }
+
+    function confirmDeletePost(postId) {
+      if (!requireAdminAccess()) return;
+      pendingDeleteId = postId;
+      pendingDeleteType = 'post';
+      document.getElementById('confirmDeleteModal').classList.remove('hidden');
+    }
+
+    function closeConfirmDelete() {
+      pendingDeleteId = null;
+      document.getElementById('confirmDeleteModal').classList.add('hidden');
+    }
+
+    function executeDeletePost() {
+      if (!requireAdminAccess() || !pendingDeleteId) return;
+      if (pendingDeleteType === 'package') {
+        savePackagesToStorage(loadPackages().filter(p => p.id !== pendingDeleteId));
+        showToast('Paket telah dihapus.');
+      } else if (pendingDeleteType === 'home') {
+        saveHomePostsToStorage(loadHomePosts().filter(p => p.id !== pendingDeleteId));
+        closeReadModal();
+        showToast('Postingan beranda telah dihapus.');
+      } else {
+        savePostsToStorage(loadPosts().filter(p => p.id !== pendingDeleteId));
+        closeReadModal();
+        showToast('Postingan telah dihapus.');
+      }
+      renderAll();
+      closeConfirmDelete();
+    }
+
+    function openReadModal(postId, source = 'article') {
+      const isHome = source === 'home';
+      const post = (isHome ? loadHomePosts() : loadPosts()).find(p => p.id === postId);
+      if (!post) return;
+      const categoryLabel = isHome ? (post.tag || 'Sorotan Beranda') : post.category;
+
+      const paragraphs = post.content.split('\n').filter(line => line.trim() !== '').map(line =>
+        `<p class="text-sm sm:text-base text-charcoal/85 leading-relaxed mb-3.5">${escapeHtml(line)}</p>`
+      ).join('');
+
+      const comments = post.comments || [];
+      const commentsHtml = comments.length
+        ? comments.map(c => `
+            <div class="bg-ivory rounded-2xl p-4 border border-gold/20">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <p class="font-bold text-sm text-emerald-deep flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-full bg-emerald-deep text-gold-light text-xs flex items-center justify-center">${escapeHtml(c.name.charAt(0).toUpperCase())}</span>
+                  ${escapeHtml(c.name)}
+                </p>
+                <span class="text-[11px] text-charcoal/50">${escapeHtml(c.date)}</span>
+              </div>
+              <p class="text-sm text-charcoal/80 pl-9">${escapeHtml(c.text)}</p>
+            </div>`).join('')
+        : `<p class="text-sm text-charcoal/55 italic">Belum ada komentar. Jadilah yang pertama berkomentar!</p>`;
+
+      const headerImg = post.image
+        ? `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.title)}" onerror="this.style.display='none'" class="w-full h-56 sm:h-64 object-cover rounded-t-3xl">`
+        : `<div class="w-full h-44 islamic-pattern rounded-t-3xl flex items-center justify-center"><i class="fa-solid fa-mosque text-5xl text-gold"></i></div>`;
+
+      const editHandler = isHome ? `openHomePostModal('${post.id}')` : `openPostModal('${post.id}')`;
+      const deleteHandler = isHome ? `confirmDeleteHomePost('${post.id}')` : `confirmDeletePost('${post.id}')`;
+
+      const adminReadActions = isAdminLoggedIn() ? `
+        <div class="flex flex-wrap gap-2 pb-6 mb-6 border-b border-gray-100">
+          <button onclick="closeReadModal(); ${editHandler};" class="px-4 py-2 rounded-full bg-emerald-soft text-emerald-deep hover:bg-emerald-deep hover:text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i class="fa-regular fa-pen-to-square"></i> Edit Postingan
+          </button>
+          <button onclick="${deleteHandler}" class="px-4 py-2 rounded-full bg-red-50 text-red-600 hover:bg-red-600 hover:text-white text-xs font-bold transition flex items-center gap-1.5">
+            <i class="fa-regular fa-trash-can"></i> Hapus Postingan
+          </button>
+        </div>` : '';
+
+      document.getElementById('readModalBody').innerHTML = `
+        <div class="relative">
+          ${headerImg}
+          <button onclick="closeReadModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-emerald-deep flex items-center justify-center shadow-lg transition">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="p-6 sm:p-8">
+          <div class="flex flex-wrap items-center gap-3 text-xs text-charcoal/60 mb-3">
+            <span class="px-3 py-1 rounded-full bg-emerald-soft text-emerald-deep font-bold">${escapeHtml(categoryLabel)}</span>
+            <span><i class="fa-regular fa-calendar mr-1 text-gold-dark"></i>${escapeHtml(post.date)}</span>
+          </div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-emerald-deep leading-snug mb-5">${escapeHtml(post.title)}</h2>
+          <div class="mb-6">${paragraphs}</div>
+          ${adminReadActions}
+          <div>
+            <h3 class="font-serif text-xl font-bold text-emerald-deep mb-4">Komentar (${comments.length})</h3>
+            <div class="space-y-3 mb-6">${commentsHtml}</div>
+            <form onsubmit="addComment(event, '${post.id}', '${isHome ? 'home' : 'article'}')" class="bg-emerald-soft/60 rounded-2xl p-5 border border-gold/25 space-y-3">
+              <p class="text-xs font-bold text-emerald-deep uppercase tracking-wider">Tulis Komentar</p>
+              <input id="commentName" type="text" required placeholder="Nama Anda" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold outline-none text-sm bg-white">
+              <textarea id="commentText" rows="3" required placeholder="Tulis komentar atau pertanyaan Anda di sini..." class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-gold outline-none text-sm bg-white"></textarea>
+              <button type="submit" class="gold-btn px-6 py-2.5 rounded-full text-emerald-dark font-bold text-xs flex items-center gap-2">
+                <i class="fa-regular fa-paper-plane"></i>
+                Kirim Komentar
+              </button>
+            </form>
+          </div>
+        </div>`;
+      document.getElementById('readModal').classList.remove('hidden');
+    }
+
+    function closeReadModal() { document.getElementById('readModal').classList.add('hidden'); }
+
+    function addComment(e, postId, source = 'article') {
+      e.preventDefault();
+      const name = document.getElementById('commentName').value.trim();
+      const text = document.getElementById('commentText').value.trim();
+      if (!name || !text) return;
+
+      const isHome = source === 'home';
+      const posts = isHome ? loadHomePosts() : loadPosts();
+      const idx = posts.findIndex(p => p.id === postId);
+      if (idx === -1) return;
+
+      if (!posts[idx].comments) posts[idx].comments = [];
+      const dateStr = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      posts[idx].comments.push({ name, date: dateStr, text });
+
+      if (isHome) saveHomePostsToStorage(posts);
+      else savePostsToStorage(posts);
+
+      renderAll();
+      openReadModal(postId, source);
+      showToast('Komentar berhasil ditambahkan!');
+    }
+
+    function sendQuickWA(e) {
+      e.preventDefault();
+      const cfg = getSiteConfig();
+      const waDigits = formatWaDigits(cfg.whatsapp);
+      const name = document.getElementById('waName').value.trim();
+      const service = document.getElementById('waService').value;
+      const msg = document.getElementById('waMsg').value.trim();
+      const text = `Assalamu'alaikum Admin ${encodeURIComponent(cfg.companyName)}.%0A%0ANama: ${encodeURIComponent(name)}%0ALayanan: ${encodeURIComponent(service)}%0APesan: ${encodeURIComponent(msg || 'Mohon info jadwal dan detail paketnya.')}`;
+      window.open(`https://wa.me/${waDigits}?text=${text}`, '_blank', 'noopener');
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    ['postModal', 'homePostModal', 'readModal', 'confirmDeleteModal', 'googleLoginModal', 'packageModal'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('click', (e) => {
+          if (e.target.id === id) e.target.classList.add('hidden');
+        });
+      }
+    });
+
+    function renderAll() {
+      applySiteConfigToUI();
+      loadSavedLogo();
+      syncAdminUI();
+      renderHomePosts();
+      renderPackages();
+      renderPosts();
+      renderAdminLists();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadAdminSession();
+      renderAll();
+      checkSecretAdminTrigger();
+    });
+
+    // Pintasan keyboard rahasia untuk Admin: Ctrl + Shift + A
+    window.addEventListener('keydown', (e) => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') {
+        e.preventDefault();
+        if (isAdminLoggedIn()) {
+          adminMode = !adminMode;
+          syncAdminUI();
+          renderAll();
+        } else {
+          openGoogleLoginModal('');
+        }
+      }
+    });
+  </script>
+</body>
+</html>
